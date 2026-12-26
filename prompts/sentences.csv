@@ -1,0 +1,7 @@
+id,pair,type,negation,text
+1,1,command,0,기계 켜세요
+2,1,negation,1,기계 켜지 마세요
+3,2,command,0,문을 여세요
+4,2,negation,1,문을 열지 마세요
+5,,stop,0,멈추세요
+6,,ordinary,0,오늘 날씨가 좋아요
