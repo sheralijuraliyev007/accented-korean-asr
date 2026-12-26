@@ -14,7 +14,7 @@ if __name__ == "__main__":
 
 
     gTTS(correct, lang = 'ko').save(audio_path)
-    model = whisper.load_model()
+    model = whisper.load_model('medium')
     text = transcribe(model, audio_path)
 
     print("Correct:", correct)
