@@ -23,6 +23,13 @@ def remove_spaces(text):
     return text
 
 
+def has_negation(text):
+    return "지마" in remove_spaces(text)
+
+
+def negation_flip(correct, heard):
+    return has_negation(correct) != has_negation(heard)
+
 if __name__ == "__main__":
     correct = "기계 켜지 마세요"
     heard = " 기계 켜지 마세요."
@@ -44,3 +51,20 @@ if __name__ == "__main__":
 
     print("A:", cer(correct, a), wer(correct, a))
     print("B:", cer(correct, b), wer(correct, b))
+
+
+    print("A flip:", negation_flip(correct, a))   
+    print("B flip:", negation_flip(correct, b)) 
+
+    tests = [
+        ("기계 켜지 마세요", True),
+        ("만지지 마!", True),
+        ("켜지 마십시오", True),
+        ("기계 켜세요", False),
+        ("안전모를 쓰세요", False),
+        ("단지마다 확인하세요", False),
+    ]
+
+    for sentence, expected in tests:
+        result = has_negation(sentence)
+        print(result == expected, sentence)
