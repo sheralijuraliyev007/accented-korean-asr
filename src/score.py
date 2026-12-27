@@ -30,6 +30,20 @@ def has_negation(text):
 def negation_flip(correct, heard):
     return has_negation(correct) != has_negation(heard)
 
+
+def lost_keys(heard, keys):
+    heard  = remove_spaces(heard)
+    lost = []
+    for key in keys.split("|"):
+        if key not in heard:
+            lost.append(key)
+
+    return lost
+
+def critical_error(correct, heard, keys):
+    return len(lost_keys(heard, keys)) > 0 or negation_flip(correct, heard)
+
+
 if __name__ == "__main__":
     correct = "기계 켜지 마세요"
     heard = " 기계 켜지 마세요."
@@ -55,6 +69,15 @@ if __name__ == "__main__":
 
     print("A flip:", negation_flip(correct, a))   
     print("B flip:", negation_flip(correct, b)) 
+
+
+
+
+    print(critical_error("기계 켜세요", "BGiston", "기계|켜"))                     # True
+    print(critical_error("기계 켜지 마세요", "비벼 쳐지 마세요", "기계|켜지"))      # True
+    print(critical_error("문을 열지 마세요", "눈을 열지 마세요", "문을|열지"))      # True
+    print(critical_error("기계 켜지 마세요", "기계 켜세요", "기계|켜지"))          # True
+    print(critical_error("문을 여세요", "문을 여세요.", "문을|여"))     
 
     tests = [
         ("기계 켜지 마세요", True),

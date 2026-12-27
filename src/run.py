@@ -6,7 +6,7 @@ from gtts import gTTS
 from transcribe import transcribe
 import numpy as np
 from noise import   add_noise
-from score import has_negation, cer, wer, negation_flip
+from score import has_negation, cer, wer, negation_flip, critical_error
 
 with open("prompts/sentences.csv", encoding='utf-8') as f:
     rows = list(csv.DictReader(f))
@@ -60,6 +60,7 @@ for row in rows:
             "cer": cer(correct, heard),
             "wer": wer(correct, heard),
             "flip": negation_flip(correct, heard),
+            "critical" : critical_error(correct, heard, row['keys'])
         })
         print(level, correct, "->", heard)
 
