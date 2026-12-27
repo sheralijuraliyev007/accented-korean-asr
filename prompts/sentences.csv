@@ -18,4 +18,4 @@ id,pair,type,negation,text,keys
 17,,stop,0,모두 멈추세요,모두|멈추
 18,,warning,0,위에서 물건이 떨어져요,위에서|떨어져
 19,,warning,0,바닥이 미끄러워요,바닥|미끄러
-20,,warning,0,뒤에 차가 와요,뒤에|차가s
+20,,warning,0,뒤에 차가 와요,뒤에|차가
