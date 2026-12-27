@@ -4,6 +4,8 @@ import os
 import whisper
 from gtts import gTTS
 from transcribe import transcribe
+import numpy as np
+from noise import   add_noise
 from score import has_negation, cer, wer, negation_flip
 
 with open("prompts/sentences.csv", encoding='utf-8') as f:
@@ -25,27 +27,45 @@ model = whisper.load_model(model_name)
 
 
 results = []
+
+
+rng = np.random.default_rng(0)
+levels = ["clean", 20, 10, 5, 0]
+
 for row in rows:
     correct = row['text']
     audio_path = f'data/tts/{row['id']}.mp3'
 
     gTTS(correct, lang="ko").save(audio_path)
-    heard = transcribe(model, audio_path)
 
-    results.append({
-        "id": row["id"],
-        "model": model_name,
-        "correct": correct,
-        "heard": heard,
-        "cer": cer(correct, heard),
-        "wer": wer(correct, heard),
-        "flip": negation_flip(correct,heard),
-    })
-    print(correct, "->", heard)
+    speech = whisper.load_audio(audio_path)
+    noise = rng.normal(size=len(speech))       
+
+    for level in levels:
+        if level == 'clean':
+            audio = speech
+        else :
+            audio= add_noise(speech, noise,level)
+
+        audio = audio.astype(np.float32)
+        heard = transcribe(model, audio)
+
+
+        results.append({
+            "id": row["id"],
+            "model": model_name,
+            "snr": level,
+            "correct": correct,
+            "heard": heard,
+            "cer": cer(correct, heard),
+            "wer": wer(correct, heard),
+            "flip": negation_flip(correct, heard),
+        })
+        print(level, correct, "->", heard)
 
 
 
-with open('results/tts_clean.csv', 'w', encoding='utf-8-sig', newline="") as f:
+with open('results/tts_white_noise.csv', 'w', encoding='utf-8-sig', newline="") as f:
     writer = csv.DictWriter(f,fieldnames= results[0].keys())
     writer.writeheader()
     writer.writerows(results)
