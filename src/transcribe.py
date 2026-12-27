@@ -4,7 +4,7 @@ from gtts import gTTS
 
 
 def transcribe(model, audio_path):
-    result = model.transcribe(audio_path, task = "transcribe", language = 'ko')
+    result = model.transcribe(audio_path, task = "transcribe", language = 'ko', temperature=0)
     return result['text']
 
 
