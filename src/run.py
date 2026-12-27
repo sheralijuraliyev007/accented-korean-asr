@@ -36,7 +36,8 @@ for row in rows:
     correct = row['text']
     audio_path = f'data/tts/{row['id']}.mp3'
 
-    gTTS(correct, lang="ko").save(audio_path)
+    if not os.path.exists(audio_path):
+        gTTS(correct, lang="ko").save(audio_path)
 
     speech = whisper.load_audio(audio_path)
     noise = rng.normal(size=len(speech))       
