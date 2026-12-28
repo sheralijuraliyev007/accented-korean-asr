@@ -10,3 +10,7 @@
 - Limit: computer voice, 6 sentences, one clip per noise
 ## 2026-12-29
 - SNR now uses speech_power (silent parts ignored). Results before this change are not comparable.
+- 30 sentences, 390 tests: 30 critical errors in 360 noisy tests, 0 flips
+- White noise 0 dB by type: command 6/10, stop 2/4, negation 3/10, warning 1/5
+- Matched pairs only: command 4/6, negation 3/6
+- To do: add more stop commands
