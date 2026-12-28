@@ -5,15 +5,27 @@ def power(x):
 
 def add_noise(speech, noise, snr_db):
     noise = np.resize(noise, len(speech))
-    target = power(speech) / (10 ** (snr_db/ 10))
+    target = speech_power(speech) / (10**(snr_db/10))
     scale = np.sqrt(target/ power(noise))
     return speech +scale * noise
+
+
+
+def speech_power(x, frame=320):
+    n = len(x) // frame
+    frames = x[:n * frame].reshape(n, frame)
+    p = np.mean(frames ** 2, axis=1)
+    active = p > .01 * p.max()
+    return p[active].mean()
 
 
 if __name__ == "__main__":
     rng  = np.random.default_rng(0)
     speech = rng.normal(size=16000)
     noise = rng.normal(size = 20000) * 3
+    silent = np.concatenate([speech, np.zeros(16000)])   # add 1 second of silence
+    print("power:", power(speech), power(silent))
+    print("speech_power:", speech_power(speech), speech_power(silent))
     
 
 

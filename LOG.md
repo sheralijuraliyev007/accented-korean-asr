@@ -8,3 +8,5 @@
 - Critical errors: 0 of 6 for both at 0 dB, 3 of 6 for white noise
 - Checked by ear: engine noise is clearly audible at 0 dB
 - Limit: computer voice, 6 sentences, one clip per noise
+## 2026-12-29
+- SNR now uses speech_power (silent parts ignored). Results before this change are not comparable.
