@@ -1,23 +1,17 @@
 import csv
-from score import has_negation
 import os
+import numpy as np
 import whisper
 from gtts import gTTS
+from check import load_sentences, check_sentences
+from noise import add_noise
+from score import cer, wer, negation_flip, critical_error
 from transcribe import transcribe
-import numpy as np
-from noise import   add_noise
-from score import has_negation, cer, wer, negation_flip, critical_error
 
-with open("prompts/sentences.csv", encoding='utf-8') as f:
-    rows = list(csv.DictReader(f))
-
+rows = load_sentences()
 print("Sentences:", len(rows))
-
-for row in rows:
-    label = row['negation'] == "1"
-    rule = has_negation(text=row['text'])
-    if label != rule :
-        print("Check this one:", row["text"])
+if check_sentences(rows) > 0:
+    raise SystemExit("Fix the sentences first.")
 
 
 os.makedirs('data/tts', exist_ok=True)
@@ -30,7 +24,7 @@ results = []
 
 
 rng = np.random.default_rng(0)
-levels = ["clean", 20, 10, 5, 0]
+
 
 
 ESC = "/content/ESC-50"
