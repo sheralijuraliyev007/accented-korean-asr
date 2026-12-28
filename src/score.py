@@ -1,4 +1,5 @@
 import jiwer
+NEGATIONS = ["지마", "안돼", "안되", "안됩", "금지"]
 
 
 
@@ -23,8 +24,13 @@ def remove_spaces(text):
     return text
 
 
+
 def has_negation(text):
-    return "지마" in remove_spaces(text)
+    text = remove_spaces(text)
+    for word in NEGATIONS:
+        if word in text :
+            return True
+    return False
 
 
 def negation_flip(correct, heard):
@@ -86,6 +92,10 @@ if __name__ == "__main__":
         ("기계 켜세요", False),
         ("안전모를 쓰세요", False),
         ("단지마다 확인하세요", False),
+        ("들어가면 안 돼요", True),
+        ("들어가면 안 됩니다", True),
+        ("여기는 출입 금지예요", True),
+        ("안으로 들어가세요", False),
     ]
 
     for sentence, expected in tests:

@@ -19,3 +19,13 @@ id,pair,type,negation,text,keys
 18,,warning,0,위에서 물건이 떨어져요,위에서|떨어져
 19,,warning,0,바닥이 미끄러워요,바닥|미끄러
 20,,warning,0,뒤에 차가 와요,뒤에|차가
+21,,negation,1,만지지 마,만지지
+22,,negation,1,들어가면 안 돼요,들어가
+23,,warning,0,조심하세요,조심
+24,,warning,0,비키세요,비키
+25,,command,0,왼쪽으로 가세요,왼쪽
+26,,command,0,뒤로 물러나세요,뒤로|물러나
+27,,command,0,안전모를 쓰세요,안전모|쓰
+28,,command,0,장갑을 끼세요,장갑|끼
+29,,negation,1,만지면 안 돼요,만지
+30,,negation,1,여기는 출입 금지예요,출입|금지
