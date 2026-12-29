@@ -51,7 +51,7 @@ model = whisper.load_model(model_name)
 
 results = []
 for item in items:
-    row = ____                                   # the sentence for this recording
+    row = by_id[item['id']]     # the sentence for this recording
     correct = row["text"]
     speech = whisper.load_audio(item["path"])
     noises["white"] = np.random.default_rng(0).normal(size=len(speech))
