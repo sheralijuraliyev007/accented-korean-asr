@@ -72,6 +72,7 @@ for item in items:
             "speaker": item["speaker"],
             "group": item["group"],
             "id": row["id"],
+            "take": item["take"],
             "model": model_name,
             "noise": name,
             "snr": level,
