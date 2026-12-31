@@ -1,5 +1,5 @@
 import jiwer
-NEGATIONS = ["지마", "안돼", "안되", "안됩", "금지"]
+NEGATIONS = ["지마", "마세요", "안돼", "안되", "안됩", "금지"]
 
 
 
@@ -96,6 +96,8 @@ if __name__ == "__main__":
         ("들어가면 안 됩니다", True),
         ("여기는 출입 금지예요", True),
         ("안으로 들어가세요", False),
+        ("기계 교체 마세요", True),
+        ("물을 마시세요", False),
     ]
 
     for sentence, expected in tests:

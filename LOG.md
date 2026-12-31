@@ -28,3 +28,10 @@
 - Key rule: a word is a key only if losing it changes what the worker does, or where.
 - Keys of ids 15 and 17 changed to follow the rule. Earlier results used the old keys.
 - To do: ask mentor about ethics approval and two readings
+## 2027-01-01
+- Compared models on own voice (60 recordings, 780 tests each)
+  - No noise: medium 19 of 60 critical, large-v3 21 of 60
+  - All tests: medium 319 critical and 50 flips, large-v3 344 critical and 52 flips
+- Bug fixed: "마세요" was not counted as a "don't" form. Flips recalculated with rescore.py.
+- A bigger model did not reduce critical errors on my voice
+- AI Hub 505 and 71479 may include Uzbek speakers, Korean nationals only

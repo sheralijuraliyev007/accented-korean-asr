@@ -1,0 +1,781 @@
+﻿speaker,group,id,take,model,noise,snr,correct,heard,cer,wer,flip,critical
+TT01,TT,1,1,large-v3,none,clean,기계 켜세요, 기계 켜세요.,0.0,0.0,False,False
+TT01,TT,1,1,large-v3,chainsaw,20,기계 켜세요, 기계 켜세요.,0.0,0.0,False,False
+TT01,TT,1,1,large-v3,chainsaw,10,기계 켜세요, 기계 켜세요.,0.0,0.0,False,False
+TT01,TT,1,1,large-v3,chainsaw,5,기계 켜세요, 기계 켜세요.,0.0,0.0,False,False
+TT01,TT,1,1,large-v3,chainsaw,0,기계 켜세요, 기계 가세요.,0.2,0.5,False,True
+TT01,TT,1,1,large-v3,engine,20,기계 켜세요, 기계 켜세요.,0.0,0.0,False,False
+TT01,TT,1,1,large-v3,engine,10,기계 켜세요, 기계 켜세요.,0.0,0.0,False,False
+TT01,TT,1,1,large-v3,engine,5,기계 켜세요, 기계 켜세요.,0.0,0.0,False,False
+TT01,TT,1,1,large-v3,engine,0,기계 켜세요, 기계 처세요.,0.2,0.5,False,True
+TT01,TT,1,1,large-v3,white,20,기계 켜세요, 기계 켜세요,0.0,0.0,False,False
+TT01,TT,1,1,large-v3,white,10,기계 켜세요, 이게 차세야,0.8,1.0,False,True
+TT01,TT,1,1,large-v3,white,5,기계 켜세요, 이게 더 세요,0.6,1.5,False,True
+TT01,TT,1,1,large-v3,white,0,기계 켜세요, 이걸로 끝까지 시청해주셔서 감사합니다.,3.4,2.0,False,True
+TT01,TT,2,1,large-v3,none,clean,기계 켜지 마세요, 기계 교체 마세요.,0.2857142857142857,0.3333333333333333,False,True
+TT01,TT,2,1,large-v3,chainsaw,20,기계 켜지 마세요, 기계 교체 마세요.,0.2857142857142857,0.3333333333333333,False,True
+TT01,TT,2,1,large-v3,chainsaw,10,기계 켜지 마세요, 기계 교체 마세요.,0.2857142857142857,0.3333333333333333,False,True
+TT01,TT,2,1,large-v3,chainsaw,5,기계 켜지 마세요, 기계 교체 마세요.,0.2857142857142857,0.3333333333333333,False,True
+TT01,TT,2,1,large-v3,chainsaw,0,기계 켜지 마세요, 기계 교체하세요.,0.42857142857142855,0.6666666666666666,True,True
+TT01,TT,2,1,large-v3,engine,20,기계 켜지 마세요, 기계 교체 마세요.,0.2857142857142857,0.3333333333333333,False,True
+TT01,TT,2,1,large-v3,engine,10,기계 켜지 마세요, 기계 결제 마세요.,0.2857142857142857,0.3333333333333333,False,True
+TT01,TT,2,1,large-v3,engine,5,기계 켜지 마세요, 기계 결제 마세요.,0.2857142857142857,0.3333333333333333,False,True
+TT01,TT,2,1,large-v3,engine,0,기계 켜지 마세요, 기계 결제 마세요,0.2857142857142857,0.3333333333333333,False,True
+TT01,TT,2,1,large-v3,white,20,기계 켜지 마세요, 기계 결제 마세요,0.2857142857142857,0.3333333333333333,False,True
+TT01,TT,2,1,large-v3,white,10,기계 켜지 마세요, 길게 결제 마세요,0.5714285714285714,0.6666666666666666,False,True
+TT01,TT,2,1,large-v3,white,5,기계 켜지 마세요, 길게 결제 마세요,0.5714285714285714,0.6666666666666666,False,True
+TT01,TT,2,1,large-v3,white,0,기계 켜지 마세요, 2개 결제하세요,0.7142857142857143,1.0,True,True
+TT01,TT,3,1,large-v3,none,clean,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT01,TT,3,1,large-v3,chainsaw,20,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT01,TT,3,1,large-v3,chainsaw,10,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT01,TT,3,1,large-v3,chainsaw,5,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT01,TT,3,1,large-v3,chainsaw,0,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT01,TT,3,1,large-v3,engine,20,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT01,TT,3,1,large-v3,engine,10,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT01,TT,3,1,large-v3,engine,5,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT01,TT,3,1,large-v3,engine,0,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT01,TT,3,1,large-v3,white,20,문을 여세요, 오늘 영상은 여기까지입니다.,2.2,1.5,False,True
+TT01,TT,3,1,large-v3,white,10,문을 여세요, 오늘 연세야,0.8,1.0,False,True
+TT01,TT,3,1,large-v3,white,5,문을 여세요, 오늘 면회야,1.0,1.0,False,True
+TT01,TT,3,1,large-v3,white,0,문을 여세요, 오늘 오후야,1.0,1.0,False,True
+TT01,TT,4,1,large-v3,none,clean,문을 열지 마세요, 문을 열지 마세요.,0.0,0.0,False,False
+TT01,TT,4,1,large-v3,chainsaw,20,문을 열지 마세요, 문을 열지 마세요.,0.0,0.0,False,False
+TT01,TT,4,1,large-v3,chainsaw,10,문을 열지 마세요, 문을 열지 마세요.,0.0,0.0,False,False
+TT01,TT,4,1,large-v3,chainsaw,5,문을 열지 마세요, 문을 열지 마세요.,0.0,0.0,False,False
+TT01,TT,4,1,large-v3,chainsaw,0,문을 열지 마세요, 문은 열지 마세요,0.14285714285714285,0.3333333333333333,False,True
+TT01,TT,4,1,large-v3,engine,20,문을 열지 마세요, 문을 열지마세요.,0.0,0.6666666666666666,False,False
+TT01,TT,4,1,large-v3,engine,10,문을 열지 마세요, 문을 열어주지 마세요.,0.2857142857142857,0.3333333333333333,False,True
+TT01,TT,4,1,large-v3,engine,5,문을 열지 마세요, 문을 열어주지 마세요,0.2857142857142857,0.3333333333333333,False,True
+TT01,TT,4,1,large-v3,engine,0,문을 열지 마세요, 오늘 유한팀 아세요?,0.8571428571428571,1.0,True,True
+TT01,TT,4,1,large-v3,white,20,문을 열지 마세요, 오늘 뷰럭이 만들었어요,1.2857142857142858,1.0,True,True
+TT01,TT,4,1,large-v3,white,10,문을 열지 마세요, 눈을 비워주세요,0.5714285714285714,1.0,True,True
+TT01,TT,4,1,large-v3,white,5,문을 열지 마세요, 눈은 열지 마세요,0.2857142857142857,0.3333333333333333,False,True
+TT01,TT,4,1,large-v3,white,0,문을 열지 마세요, 눈은 멀지 마세요,0.42857142857142855,0.6666666666666666,False,True
+TT01,TT,5,1,large-v3,none,clean,멈추세요, 보험 주세요.,0.75,2.0,False,True
+TT01,TT,5,1,large-v3,chainsaw,20,멈추세요, 보험 주세요.,0.75,2.0,False,True
+TT01,TT,5,1,large-v3,chainsaw,10,멈추세요, 보험 주세요.,0.75,2.0,False,True
+TT01,TT,5,1,large-v3,chainsaw,5,멈추세요, 보험 주세요.,0.75,2.0,False,True
+TT01,TT,5,1,large-v3,chainsaw,0,멈추세요, 멈추세요.,0.0,0.0,False,False
+TT01,TT,5,1,large-v3,engine,20,멈추세요, 보험 주세요.,0.75,2.0,False,True
+TT01,TT,5,1,large-v3,engine,10,멈추세요, 범주세요.,0.5,1.0,False,True
+TT01,TT,5,1,large-v3,engine,5,멈추세요, 범주세요.,0.5,1.0,False,True
+TT01,TT,5,1,large-v3,engine,0,멈추세요, 마음 주세요,0.75,2.0,False,True
+TT01,TT,5,1,large-v3,white,20,멈추세요, 멈추세요.,0.0,0.0,False,False
+TT01,TT,5,1,large-v3,white,10,멈추세요, 멈추세요.,0.0,0.0,False,False
+TT01,TT,5,1,large-v3,white,5,멈추세요, 멈추세요,0.0,0.0,False,False
+TT01,TT,5,1,large-v3,white,0,멈추세요, 멈추세요,0.0,0.0,False,False
+TT01,TT,6,1,large-v3,none,clean,오늘 날씨가 좋아요, 오늘 날씨가 좋아요.,0.0,0.0,False,False
+TT01,TT,6,1,large-v3,chainsaw,20,오늘 날씨가 좋아요, 오늘 날씨가 좋아요.,0.0,0.0,False,False
+TT01,TT,6,1,large-v3,chainsaw,10,오늘 날씨가 좋아요, 오늘 날씨가 좋아요.,0.0,0.0,False,False
+TT01,TT,6,1,large-v3,chainsaw,5,오늘 날씨가 좋아요, 오늘 날씨가 좋아요.,0.0,0.0,False,False
+TT01,TT,6,1,large-v3,chainsaw,0,오늘 날씨가 좋아요, 오늘 날씨가 좋아요,0.0,0.0,False,False
+TT01,TT,6,1,large-v3,engine,20,오늘 날씨가 좋아요, 오늘 날씨가 좋아요.,0.0,0.0,False,False
+TT01,TT,6,1,large-v3,engine,10,오늘 날씨가 좋아요, 오늘 날씨가 좋아요.,0.0,0.0,False,False
+TT01,TT,6,1,large-v3,engine,5,오늘 날씨가 좋아요, 오늘 날씨가 좋아요.,0.0,0.0,False,False
+TT01,TT,6,1,large-v3,engine,0,오늘 날씨가 좋아요, 오늘 날씨가 좋아요,0.0,0.0,False,False
+TT01,TT,6,1,large-v3,white,20,오늘 날씨가 좋아요, 오늘 날씨가 좋아요.,0.0,0.0,False,False
+TT01,TT,6,1,large-v3,white,10,오늘 날씨가 좋아요, 오늘 날씨가 좋아요,0.0,0.0,False,False
+TT01,TT,6,1,large-v3,white,5,오늘 날씨가 좋아요, 오늘 날씨가 좋아요,0.0,0.0,False,False
+TT01,TT,6,1,large-v3,white,0,오늘 날씨가 좋아요, 오늘 날씨가 좋아요,0.0,0.0,False,False
+TT01,TT,7,1,large-v3,none,clean,버튼을 누르세요, 버튼을 누르세요.,0.0,0.0,False,False
+TT01,TT,7,1,large-v3,chainsaw,20,버튼을 누르세요, 버튼을 누르세요.,0.0,0.0,False,False
+TT01,TT,7,1,large-v3,chainsaw,10,버튼을 누르세요, 버튼은 누르세요.,0.14285714285714285,0.5,False,False
+TT01,TT,7,1,large-v3,chainsaw,5,버튼을 누르세요, 버튼은 도르대요.,0.42857142857142855,1.0,False,True
+TT01,TT,7,1,large-v3,chainsaw,0,버튼을 누르세요, 꽃들은 도르대,0.8571428571428571,1.0,False,True
+TT01,TT,7,1,large-v3,engine,20,버튼을 누르세요, 버튼을 누르세요.,0.0,0.0,False,False
+TT01,TT,7,1,large-v3,engine,10,버튼을 누르세요, 버튼을 누르세요.,0.0,0.0,False,False
+TT01,TT,7,1,large-v3,engine,5,버튼을 누르세요, 왓드는 도르세라,0.7142857142857143,1.0,False,True
+TT01,TT,7,1,large-v3,engine,0,버튼을 누르세요, 봤던 한 도를 든다.,1.0,2.0,False,True
+TT01,TT,7,1,large-v3,white,20,버튼을 누르세요, 봤던 날 도르대요.,0.7142857142857143,1.5,False,True
+TT01,TT,7,1,large-v3,white,10,버튼을 누르세요, 봤던 날 도르대야.,0.8571428571428571,1.5,False,True
+TT01,TT,7,1,large-v3,white,5,버튼을 누르세요, 꽃들는 도르대,0.8571428571428571,1.0,False,True
+TT01,TT,7,1,large-v3,white,0,버튼을 누르세요, 버스는 도로대,0.8571428571428571,1.0,False,True
+TT01,TT,8,1,large-v3,none,clean,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT01,TT,8,1,large-v3,chainsaw,20,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT01,TT,8,1,large-v3,chainsaw,10,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT01,TT,8,1,large-v3,chainsaw,5,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT01,TT,8,1,large-v3,chainsaw,0,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT01,TT,8,1,large-v3,engine,20,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT01,TT,8,1,large-v3,engine,10,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT01,TT,8,1,large-v3,engine,5,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT01,TT,8,1,large-v3,engine,0,버튼을 누르지 마세요, 버튼은 누르지 마세요.,0.1111111111111111,0.3333333333333333,False,False
+TT01,TT,8,1,large-v3,white,20,버튼을 누르지 마세요, 어트는 노래 팀 하세요.,0.7777777777777778,1.3333333333333333,True,True
+TT01,TT,8,1,large-v3,white,10,버튼을 누르지 마세요, 버튼은 누르지 마세요.,0.1111111111111111,0.3333333333333333,False,False
+TT01,TT,8,1,large-v3,white,5,버튼을 누르지 마세요, 버튼은 누르지 마세요.,0.1111111111111111,0.3333333333333333,False,False
+TT01,TT,8,1,large-v3,white,0,버튼을 누르지 마세요, 버튼은 누르지 마세요.,0.1111111111111111,0.3333333333333333,False,False
+TT01,TT,9,1,large-v3,none,clean,전원을 끄세요, 전원을 크세요.,0.16666666666666666,0.5,False,True
+TT01,TT,9,1,large-v3,chainsaw,20,전원을 끄세요, 전원을 크세요.,0.16666666666666666,0.5,False,True
+TT01,TT,9,1,large-v3,chainsaw,10,전원을 끄세요, 전원을 켜세요.,0.16666666666666666,0.5,False,True
+TT01,TT,9,1,large-v3,chainsaw,5,전원을 끄세요, 정원을 크세요.,0.3333333333333333,1.0,False,True
+TT01,TT,9,1,large-v3,chainsaw,0,전원을 끄세요, 다음 번에는 해주세요.,1.1666666666666667,1.5,False,True
+TT01,TT,9,1,large-v3,engine,20,전원을 끄세요, 전원을 크세요.,0.16666666666666666,0.5,False,True
+TT01,TT,9,1,large-v3,engine,10,전원을 끄세요, 전원을 크세요.,0.16666666666666666,0.5,False,True
+TT01,TT,9,1,large-v3,engine,5,전원을 끄세요, 전원을 크세요.,0.16666666666666666,0.5,False,True
+TT01,TT,9,1,large-v3,engine,0,전원을 끄세요, 정원을 크세요,0.3333333333333333,1.0,False,True
+TT01,TT,9,1,large-v3,white,20,전원을 끄세요, 전원을 크세요.,0.16666666666666666,0.5,False,True
+TT01,TT,9,1,large-v3,white,10,전원을 끄세요, 병원은 크세요,0.5,1.0,False,True
+TT01,TT,9,1,large-v3,white,5,전원을 끄세요, 방문은 크세요,0.6666666666666666,1.0,False,True
+TT01,TT,9,1,large-v3,white,0,전원을 끄세요, 방문하면 크세요,0.8333333333333334,1.0,False,True
+TT01,TT,10,1,large-v3,none,clean,전원을 끄지 마세요, 정원은 끄지 마세요.,0.25,0.3333333333333333,False,True
+TT01,TT,10,1,large-v3,chainsaw,20,전원을 끄지 마세요, 정원은 뜨지 마세요.,0.375,0.6666666666666666,False,True
+TT01,TT,10,1,large-v3,chainsaw,10,전원을 끄지 마세요, 정원은 뜨지 마세요.,0.375,0.6666666666666666,False,True
+TT01,TT,10,1,large-v3,chainsaw,5,전원을 끄지 마세요, 정원은 뜨지 마세요.,0.375,0.6666666666666666,False,True
+TT01,TT,10,1,large-v3,chainsaw,0,전원을 끄지 마세요, 더운 거는 뜨지 마세요.,0.625,1.0,False,True
+TT01,TT,10,1,large-v3,engine,20,전원을 끄지 마세요, 정원은 끄지 마세요.,0.25,0.3333333333333333,False,True
+TT01,TT,10,1,large-v3,engine,10,전원을 끄지 마세요, 정원은 끄지 마세요,0.25,0.3333333333333333,False,True
+TT01,TT,10,1,large-v3,engine,5,전원을 끄지 마세요, 정원은 끄지 마세요,0.25,0.3333333333333333,False,True
+TT01,TT,10,1,large-v3,engine,0,전원을 끄지 마세요, 정원은 뜨지 마세요,0.375,0.6666666666666666,False,True
+TT01,TT,10,1,large-v3,white,20,전원을 끄지 마세요, 정원은 끄지 마세요.,0.25,0.3333333333333333,False,True
+TT01,TT,10,1,large-v3,white,10,전원을 끄지 마세요, 정원은 쓰지 마세요.,0.375,0.6666666666666666,False,True
+TT01,TT,10,1,large-v3,white,5,전원을 끄지 마세요, 정원은 쓰지 마세요,0.375,0.6666666666666666,False,True
+TT01,TT,10,1,large-v3,white,0,전원을 끄지 마세요, 정보는 쓰지 마세요,0.5,0.6666666666666666,False,True
+TT01,TT,11,1,large-v3,none,clean,사다리에 올라가세요, 사자리에 올라가세요.,0.1111111111111111,0.5,False,True
+TT01,TT,11,1,large-v3,chainsaw,20,사다리에 올라가세요, 사자리에 올라가세요.,0.1111111111111111,0.5,False,True
+TT01,TT,11,1,large-v3,chainsaw,10,사다리에 올라가세요, 사자리에 올라가세요.,0.1111111111111111,0.5,False,True
+TT01,TT,11,1,large-v3,chainsaw,5,사다리에 올라가세요, 사자리에 올라가세요,0.1111111111111111,0.5,False,True
+TT01,TT,11,1,large-v3,chainsaw,0,사다리에 올라가세요, 다자리에 올라가세요,0.2222222222222222,0.5,False,True
+TT01,TT,11,1,large-v3,engine,20,사다리에 올라가세요, 사자리에 올라가세요.,0.1111111111111111,0.5,False,True
+TT01,TT,11,1,large-v3,engine,10,사다리에 올라가세요, 사자리에 올라가세요.,0.1111111111111111,0.5,False,True
+TT01,TT,11,1,large-v3,engine,5,사다리에 올라가세요, 사자리에 올라가세요,0.1111111111111111,0.5,False,True
+TT01,TT,11,1,large-v3,engine,0,사다리에 올라가세요, 사자리에 올라가세요,0.1111111111111111,0.5,False,True
+TT01,TT,11,1,large-v3,white,20,사다리에 올라가세요, 사자리에 올라가세요.,0.1111111111111111,0.5,False,True
+TT01,TT,11,1,large-v3,white,10,사다리에 올라가세요, 사자리에 올라가세요,0.1111111111111111,0.5,False,True
+TT01,TT,11,1,large-v3,white,5,사다리에 올라가세요, 다자리에 올라가세요,0.2222222222222222,0.5,False,True
+TT01,TT,11,1,large-v3,white,0,사다리에 올라가세요, 다자리에 올라가세요,0.2222222222222222,0.5,False,True
+TT01,TT,12,1,large-v3,none,clean,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT01,TT,12,1,large-v3,chainsaw,20,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT01,TT,12,1,large-v3,chainsaw,10,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT01,TT,12,1,large-v3,chainsaw,5,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT01,TT,12,1,large-v3,chainsaw,0,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT01,TT,12,1,large-v3,engine,20,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT01,TT,12,1,large-v3,engine,10,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT01,TT,12,1,large-v3,engine,5,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT01,TT,12,1,large-v3,engine,0,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT01,TT,12,1,large-v3,white,20,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT01,TT,12,1,large-v3,white,10,사다리에 올라가지 마세요, 바다리에 올라가지 마세요,0.09090909090909091,0.3333333333333333,False,True
+TT01,TT,12,1,large-v3,white,5,사다리에 올라가지 마세요, 바다리에 올라가지 마세요,0.09090909090909091,0.3333333333333333,False,True
+TT01,TT,12,1,large-v3,white,0,사다리에 올라가지 마세요, 바다리에 올라가시면 되요,0.36363636363636365,1.0,True,True
+TT01,TT,13,1,large-v3,none,clean,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT01,TT,13,1,large-v3,chainsaw,20,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT01,TT,13,1,large-v3,chainsaw,10,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT01,TT,13,1,large-v3,chainsaw,5,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT01,TT,13,1,large-v3,chainsaw,0,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT01,TT,13,1,large-v3,engine,20,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT01,TT,13,1,large-v3,engine,10,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT01,TT,13,1,large-v3,engine,5,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT01,TT,13,1,large-v3,engine,0,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT01,TT,13,1,large-v3,white,20,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT01,TT,13,1,large-v3,white,10,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT01,TT,13,1,large-v3,white,5,안으로 들어가세요, 안으로 들어가세요,0.0,0.0,False,False
+TT01,TT,13,1,large-v3,white,0,안으로 들어가세요, 안으로 들어가세요,0.0,0.0,False,False
+TT01,TT,14,1,large-v3,none,clean,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT01,TT,14,1,large-v3,chainsaw,20,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT01,TT,14,1,large-v3,chainsaw,10,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT01,TT,14,1,large-v3,chainsaw,5,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT01,TT,14,1,large-v3,chainsaw,0,안으로 들어가지 마세요, 안으로 들어가지 마세요,0.0,0.0,False,False
+TT01,TT,14,1,large-v3,engine,20,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT01,TT,14,1,large-v3,engine,10,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT01,TT,14,1,large-v3,engine,5,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT01,TT,14,1,large-v3,engine,0,안으로 들어가지 마세요, 안으로 들어가지 마세요,0.0,0.0,False,False
+TT01,TT,14,1,large-v3,white,20,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT01,TT,14,1,large-v3,white,10,안으로 들어가지 마세요, 안으로 들어가지 마세요,0.0,0.0,False,False
+TT01,TT,14,1,large-v3,white,5,안으로 들어가지 마세요," 아, 여기가 들어가지 마세요.",0.4,0.6666666666666666,False,True
+TT01,TT,14,1,large-v3,white,0,안으로 들어가지 마세요, 다음 영상에서 만나요.,0.9,1.0,True,True
+TT01,TT,15,1,large-v3,none,clean,작업을 중지하세요, 작업을 종지하세요.,0.125,0.5,False,True
+TT01,TT,15,1,large-v3,chainsaw,20,작업을 중지하세요, 작업을 중지하세요.,0.0,0.0,False,False
+TT01,TT,15,1,large-v3,chainsaw,10,작업을 중지하세요, 작업을 응제하세요.,0.25,0.5,False,True
+TT01,TT,15,1,large-v3,chainsaw,5,작업을 중지하세요, 작업을 유지하세요.,0.125,0.5,False,True
+TT01,TT,15,1,large-v3,chainsaw,0,작업을 중지하세요, 과거학은 응시하세요.,0.75,1.0,False,True
+TT01,TT,15,1,large-v3,engine,20,작업을 중지하세요, 작업을 공지하세요.,0.125,0.5,False,True
+TT01,TT,15,1,large-v3,engine,10,작업을 중지하세요, 작업을 중지하세요.,0.0,0.0,False,False
+TT01,TT,15,1,large-v3,engine,5,작업을 중지하세요, 작업을 중지하세요.,0.0,0.0,False,False
+TT01,TT,15,1,large-v3,engine,0,작업을 중지하세요, 작업을 유지하세요.,0.125,0.5,False,True
+TT01,TT,15,1,large-v3,white,20,작업을 중지하세요, 작업을 중지하세요.,0.0,0.0,False,False
+TT01,TT,15,1,large-v3,white,10,작업을 중지하세요, 작업을 중지하세요.,0.0,0.0,False,False
+TT01,TT,15,1,large-v3,white,5,작업을 중지하세요, 작업을 중지하세요.,0.0,0.0,False,False
+TT01,TT,15,1,large-v3,white,0,작업을 중지하세요, 작업을 준비하세요.,0.25,0.5,False,True
+TT01,TT,16,1,large-v3,none,clean,기계를 세우세요, 기계는 세우세요.,0.14285714285714285,0.5,False,False
+TT01,TT,16,1,large-v3,chainsaw,20,기계를 세우세요, 기계는 세우세요.,0.14285714285714285,0.5,False,False
+TT01,TT,16,1,large-v3,chainsaw,10,기계를 세우세요, 기계는 세우세요.,0.14285714285714285,0.5,False,False
+TT01,TT,16,1,large-v3,chainsaw,5,기계를 세우세요, 기계는 데우세요,0.2857142857142857,1.0,False,True
+TT01,TT,16,1,large-v3,chainsaw,0,기계를 세우세요, 기계는 내묻어요,0.5714285714285714,1.0,False,True
+TT01,TT,16,1,large-v3,engine,20,기계를 세우세요, 기계는 세우세요.,0.14285714285714285,0.5,False,False
+TT01,TT,16,1,large-v3,engine,10,기계를 세우세요, 기계는 세우세요.,0.14285714285714285,0.5,False,False
+TT01,TT,16,1,large-v3,engine,5,기계를 세우세요, 기계는 세우세요.,0.14285714285714285,0.5,False,False
+TT01,TT,16,1,large-v3,engine,0,기계를 세우세요, 기계는 세우세요.,0.14285714285714285,0.5,False,False
+TT01,TT,16,1,large-v3,white,20,기계를 세우세요, 기계는 세우세요.,0.14285714285714285,0.5,False,False
+TT01,TT,16,1,large-v3,white,10,기계를 세우세요, 비계는 세우세요,0.2857142857142857,0.5,False,True
+TT01,TT,16,1,large-v3,white,5,기계를 세우세요, 비계는 내고세요,0.5714285714285714,1.0,False,True
+TT01,TT,16,1,large-v3,white,0,기계를 세우세요, 비계는 세우세요,0.2857142857142857,0.5,False,True
+TT01,TT,17,1,large-v3,none,clean,모두 멈추세요, 모두 멈추세요.,0.0,0.0,False,False
+TT01,TT,17,1,large-v3,chainsaw,20,모두 멈추세요, 모두 멈추세요.,0.0,0.0,False,False
+TT01,TT,17,1,large-v3,chainsaw,10,모두 멈추세요, 모두 멈추세요,0.0,0.0,False,False
+TT01,TT,17,1,large-v3,chainsaw,5,모두 멈추세요, 모두 멈추세요,0.0,0.0,False,False
+TT01,TT,17,1,large-v3,chainsaw,0,모두 멈추세요, 모두 멈추세요,0.0,0.0,False,False
+TT01,TT,17,1,large-v3,engine,20,모두 멈추세요, 모두 멈추세요.,0.0,0.0,False,False
+TT01,TT,17,1,large-v3,engine,10,모두 멈추세요, 모두 멈추세요.,0.0,0.0,False,False
+TT01,TT,17,1,large-v3,engine,5,모두 멈추세요, 모두 멈추세요.,0.0,0.0,False,False
+TT01,TT,17,1,large-v3,engine,0,모두 멈추세요, 모두 멈추세요.,0.0,0.0,False,False
+TT01,TT,17,1,large-v3,white,20,모두 멈추세요, 모두 멈추세요.,0.0,0.0,False,False
+TT01,TT,17,1,large-v3,white,10,모두 멈추세요, 모두 멈추세요,0.0,0.0,False,False
+TT01,TT,17,1,large-v3,white,5,모두 멈추세요, 모두 멈추세요,0.0,0.0,False,False
+TT01,TT,17,1,large-v3,white,0,모두 멈추세요, 모두 멈추세요,0.0,0.0,False,False
+TT01,TT,18,1,large-v3,none,clean,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT01,TT,18,1,large-v3,chainsaw,20,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT01,TT,18,1,large-v3,chainsaw,10,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT01,TT,18,1,large-v3,chainsaw,5,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT01,TT,18,1,large-v3,chainsaw,0,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT01,TT,18,1,large-v3,engine,20,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT01,TT,18,1,large-v3,engine,10,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT01,TT,18,1,large-v3,engine,5,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT01,TT,18,1,large-v3,engine,0,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT01,TT,18,1,large-v3,white,20,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT01,TT,18,1,large-v3,white,10,위에서 물건이 떨어져요, 위에서 물관이 떨어져요.,0.1,0.3333333333333333,False,False
+TT01,TT,18,1,large-v3,white,5,위에서 물건이 떨어져요, 그에서 물건이 떨어져요.,0.1,0.3333333333333333,False,True
+TT01,TT,18,1,large-v3,white,0,위에서 물건이 떨어져요," 예, 다 무조건이 떨어져요.",0.4,1.0,False,True
+TT01,TT,19,1,large-v3,none,clean,바닥이 미끄러워요, 바닥이 미끄러워요.,0.0,0.0,False,False
+TT01,TT,19,1,large-v3,chainsaw,20,바닥이 미끄러워요, 바닥이 미끄러워요.,0.0,0.0,False,False
+TT01,TT,19,1,large-v3,chainsaw,10,바닥이 미끄러워요, 바닥이 미끄러워요.,0.0,0.0,False,False
+TT01,TT,19,1,large-v3,chainsaw,5,바닥이 미끄러워요, 바닥이 미끄러워요.,0.0,0.0,False,False
+TT01,TT,19,1,large-v3,chainsaw,0,바닥이 미끄러워요, 바닥이 미끄러워요,0.0,0.0,False,False
+TT01,TT,19,1,large-v3,engine,20,바닥이 미끄러워요, 바닥이 미끄러워요,0.0,0.0,False,False
+TT01,TT,19,1,large-v3,engine,10,바닥이 미끄러워요, 바닥이 미끄러워요,0.0,0.0,False,False
+TT01,TT,19,1,large-v3,engine,5,바닥이 미끄러워요, 바닥이 미끄러워요,0.0,0.0,False,False
+TT01,TT,19,1,large-v3,engine,0,바닥이 미끄러워요, 하나님 잊게로요,0.875,1.0,False,True
+TT01,TT,19,1,large-v3,white,20,바닥이 미끄러워요, 바닥이 미끄러워요.,0.0,0.0,False,False
+TT01,TT,19,1,large-v3,white,10,바닥이 미끄러워요, 바닥이 미끄러워요,0.0,0.0,False,False
+TT01,TT,19,1,large-v3,white,5,바닥이 미끄러워요, 바닥이 미끄러워요,0.0,0.0,False,False
+TT01,TT,19,1,large-v3,white,0,바닥이 미끄러워요, 바람이 미끄러워요,0.125,0.5,False,True
+TT01,TT,20,1,large-v3,none,clean,뒤에 차가 와요, 뒤에 자가 와요.,0.16666666666666666,0.3333333333333333,False,True
+TT01,TT,20,1,large-v3,chainsaw,20,뒤에 차가 와요, 뒤에 자가 와요.,0.16666666666666666,0.3333333333333333,False,True
+TT01,TT,20,1,large-v3,chainsaw,10,뒤에 차가 와요, 뒤에 다가와요,0.16666666666666666,0.6666666666666666,False,True
+TT01,TT,20,1,large-v3,chainsaw,5,뒤에 차가 와요, 뒤에 다가와요,0.16666666666666666,0.6666666666666666,False,True
+TT01,TT,20,1,large-v3,chainsaw,0,뒤에 차가 와요, 뒤에 사과가요.,0.5,0.6666666666666666,False,True
+TT01,TT,20,1,large-v3,engine,20,뒤에 차가 와요, 뒤에 자가 와요.,0.16666666666666666,0.3333333333333333,False,True
+TT01,TT,20,1,large-v3,engine,10,뒤에 차가 와요, 뒤에 자가 봐요,0.3333333333333333,0.6666666666666666,False,True
+TT01,TT,20,1,large-v3,engine,5,뒤에 차가 와요, 제일 작아요,0.8333333333333334,1.0,False,True
+TT01,TT,20,1,large-v3,engine,0,뒤에 차가 와요, 제일 잘 알아요,0.8333333333333334,1.0,False,True
+TT01,TT,20,1,large-v3,white,20,뒤에 차가 와요, 뒤에 자가 봐요.,0.3333333333333333,0.6666666666666666,False,True
+TT01,TT,20,1,large-v3,white,10,뒤에 차가 와요, 뒤에 다가와요,0.16666666666666666,0.6666666666666666,False,True
+TT01,TT,20,1,large-v3,white,5,뒤에 차가 와요, 뒤에 막아봐요,0.5,0.6666666666666666,False,True
+TT01,TT,20,1,large-v3,white,0,뒤에 차가 와요, 뒤에 막아봐요,0.5,0.6666666666666666,False,True
+TT01,TT,21,1,large-v3,none,clean,만지지 마, 만지지마,0.0,1.0,False,False
+TT01,TT,21,1,large-v3,chainsaw,20,만지지 마, 만지지 마,0.0,0.0,False,False
+TT01,TT,21,1,large-v3,chainsaw,10,만지지 마, 만지지마,0.0,1.0,False,False
+TT01,TT,21,1,large-v3,chainsaw,5,만지지 마, 만지지 마,0.0,0.0,False,False
+TT01,TT,21,1,large-v3,chainsaw,0,만지지 마, 만지지마,0.0,1.0,False,False
+TT01,TT,21,1,large-v3,engine,20,만지지 마, 만지지마,0.0,1.0,False,False
+TT01,TT,21,1,large-v3,engine,10,만지지 마, 만지지마,0.0,1.0,False,False
+TT01,TT,21,1,large-v3,engine,5,만지지 마, 만지지마,0.0,1.0,False,False
+TT01,TT,21,1,large-v3,engine,0,만지지 마, 난 지지마,0.25,1.0,False,True
+TT01,TT,21,1,large-v3,white,20,만지지 마, 만지지 마.,0.0,0.0,False,False
+TT01,TT,21,1,large-v3,white,10,만지지 마, 만지지마,0.0,1.0,False,False
+TT01,TT,21,1,large-v3,white,5,만지지 마, 만지지마,0.0,1.0,False,False
+TT01,TT,21,1,large-v3,white,0,만지지 마, 만지지마,0.0,1.0,False,False
+TT01,TT,22,1,large-v3,none,clean,들어가면 안 돼요, 들어가면 안 돼요.,0.0,0.0,False,False
+TT01,TT,22,1,large-v3,chainsaw,20,들어가면 안 돼요, 들어가면 안 돼요.,0.0,0.0,False,False
+TT01,TT,22,1,large-v3,chainsaw,10,들어가면 안 돼요, 들어가면 안 돼요.,0.0,0.0,False,False
+TT01,TT,22,1,large-v3,chainsaw,5,들어가면 안 돼요, 들어가면 안 돼요.,0.0,0.0,False,False
+TT01,TT,22,1,large-v3,chainsaw,0,들어가면 안 돼요, 들어가면 안돼요,0.0,0.6666666666666666,False,False
+TT01,TT,22,1,large-v3,engine,20,들어가면 안 돼요, 들어가면 안 돼요.,0.0,0.0,False,False
+TT01,TT,22,1,large-v3,engine,10,들어가면 안 돼요, 들어가면 안 돼요.,0.0,0.0,False,False
+TT01,TT,22,1,large-v3,engine,5,들어가면 안 돼요, 들어가면 안 돼요.,0.0,0.0,False,False
+TT01,TT,22,1,large-v3,engine,0,들어가면 안 돼요, 들어가면 안돼요,0.0,0.6666666666666666,False,False
+TT01,TT,22,1,large-v3,white,20,들어가면 안 돼요, 들어가면 안 돼요.,0.0,0.0,False,False
+TT01,TT,22,1,large-v3,white,10,들어가면 안 돼요, 들어가면 안되요.,0.14285714285714285,0.6666666666666666,False,False
+TT01,TT,22,1,large-v3,white,5,들어가면 안 돼요, 들어가면 안 돼요.,0.0,0.0,False,False
+TT01,TT,22,1,large-v3,white,0,들어가면 안 돼요, 들어가면 안 돼요.,0.0,0.0,False,False
+TT01,TT,23,1,large-v3,none,clean,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT01,TT,23,1,large-v3,chainsaw,20,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT01,TT,23,1,large-v3,chainsaw,10,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT01,TT,23,1,large-v3,chainsaw,5,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT01,TT,23,1,large-v3,chainsaw,0,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT01,TT,23,1,large-v3,engine,20,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT01,TT,23,1,large-v3,engine,10,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT01,TT,23,1,large-v3,engine,5,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT01,TT,23,1,large-v3,engine,0,조심하세요, 수시마세요,0.6,1.0,True,True
+TT01,TT,23,1,large-v3,white,20,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT01,TT,23,1,large-v3,white,10,조심하세요, 조심하세요,0.0,0.0,False,False
+TT01,TT,23,1,large-v3,white,5,조심하세요, 조심하세요,0.0,0.0,False,False
+TT01,TT,23,1,large-v3,white,0,조심하세요, 붙여놨어요,0.8,1.0,False,True
+TT01,TT,24,1,large-v3,none,clean,비키세요, 비키세요.,0.0,0.0,False,False
+TT01,TT,24,1,large-v3,chainsaw,20,비키세요, 비키세요,0.0,0.0,False,False
+TT01,TT,24,1,large-v3,chainsaw,10,비키세요, 비키세요,0.0,0.0,False,False
+TT01,TT,24,1,large-v3,chainsaw,5,비키세요, 비키세요,0.0,0.0,False,False
+TT01,TT,24,1,large-v3,chainsaw,0,비키세요, 핏기세요,0.5,1.0,False,True
+TT01,TT,24,1,large-v3,engine,20,비키세요, 비키세요,0.0,0.0,False,False
+TT01,TT,24,1,large-v3,engine,10,비키세요, 읽기세요,0.5,1.0,False,True
+TT01,TT,24,1,large-v3,engine,5,비키세요, 히키세요,0.25,1.0,False,True
+TT01,TT,24,1,large-v3,engine,0,비키세요, 입기세요,0.5,1.0,False,True
+TT01,TT,24,1,large-v3,white,20,비키세요, 引きせよ。,1.25,1.0,False,True
+TT01,TT,24,1,large-v3,white,10,비키세요, 히히 세아,0.75,2.0,False,True
+TT01,TT,24,1,large-v3,white,5,비키세요, 이..이 새야..,1.0,2.0,False,True
+TT01,TT,24,1,large-v3,white,0,비키세요, 이... 이 새야...,1.0,3.0,False,True
+TT01,TT,25,1,large-v3,none,clean,왼쪽으로 가세요, 윈쪽으로 가세요.,0.14285714285714285,0.5,False,True
+TT01,TT,25,1,large-v3,chainsaw,20,왼쪽으로 가세요, 윈쪽으로 가세요.,0.14285714285714285,0.5,False,True
+TT01,TT,25,1,large-v3,chainsaw,10,왼쪽으로 가세요, 윈쪽으로 가세요.,0.14285714285714285,0.5,False,True
+TT01,TT,25,1,large-v3,chainsaw,5,왼쪽으로 가세요, 윈 쪽으로 가세요,0.14285714285714285,1.0,False,True
+TT01,TT,25,1,large-v3,chainsaw,0,왼쪽으로 가세요, 윈즈 오븐 가세요,0.5714285714285714,1.0,False,True
+TT01,TT,25,1,large-v3,engine,20,왼쪽으로 가세요, 윈쪽으로 가세요.,0.14285714285714285,0.5,False,True
+TT01,TT,25,1,large-v3,engine,10,왼쪽으로 가세요, 윈 쪽으로 가세요.,0.14285714285714285,1.0,False,True
+TT01,TT,25,1,large-v3,engine,5,왼쪽으로 가세요, 윈 쪽으로 가세요.,0.14285714285714285,1.0,False,True
+TT01,TT,25,1,large-v3,engine,0,왼쪽으로 가세요, 윈쪽으로 가세요.,0.14285714285714285,0.5,False,True
+TT01,TT,25,1,large-v3,white,20,왼쪽으로 가세요, 윈쪽으로 가세요.,0.14285714285714285,0.5,False,True
+TT01,TT,25,1,large-v3,white,10,왼쪽으로 가세요, 윈 쪽으로 가세요,0.14285714285714285,1.0,False,True
+TT01,TT,25,1,large-v3,white,5,왼쪽으로 가세요, 윈 쪽으로 가세요,0.14285714285714285,1.0,False,True
+TT01,TT,25,1,large-v3,white,0,왼쪽으로 가세요, 윈트 그루가세요,0.5714285714285714,1.0,False,True
+TT01,TT,26,1,large-v3,none,clean,뒤로 물러나세요, 제로 물러나세요.,0.14285714285714285,0.5,False,True
+TT01,TT,26,1,large-v3,chainsaw,20,뒤로 물러나세요, 새로 물러나세요.,0.14285714285714285,0.5,False,True
+TT01,TT,26,1,large-v3,chainsaw,10,뒤로 물러나세요, 새로 운전하세요.,0.5714285714285714,1.0,False,True
+TT01,TT,26,1,large-v3,chainsaw,5,뒤로 물러나세요, 새로 운전하세요.,0.5714285714285714,1.0,False,True
+TT01,TT,26,1,large-v3,chainsaw,0,뒤로 물러나세요, 대로 운전하세요.,0.5714285714285714,1.0,False,True
+TT01,TT,26,1,large-v3,engine,20,뒤로 물러나세요, 새로 물러나세요.,0.14285714285714285,0.5,False,True
+TT01,TT,26,1,large-v3,engine,10,뒤로 물러나세요, 새로 물러나세요.,0.14285714285714285,0.5,False,True
+TT01,TT,26,1,large-v3,engine,5,뒤로 물러나세요, 새로 물러나세요.,0.14285714285714285,0.5,False,True
+TT01,TT,26,1,large-v3,engine,0,뒤로 물러나세요, 새로 문건하세요.,0.5714285714285714,1.0,False,True
+TT01,TT,26,1,large-v3,white,20,뒤로 물러나세요, 피로 물러나세요.,0.14285714285714285,0.5,False,True
+TT01,TT,26,1,large-v3,white,10,뒤로 물러나세요, 새로 물러나세요.,0.14285714285714285,0.5,False,True
+TT01,TT,26,1,large-v3,white,5,뒤로 물러나세요, 새로 물러나세요.,0.14285714285714285,0.5,False,True
+TT01,TT,26,1,large-v3,white,0,뒤로 물러나세요, 새로 문 여 놔 줘.,0.8571428571428571,2.5,False,True
+TT01,TT,27,1,large-v3,none,clean,안전모를 쓰세요, 안 좋은 모를 쓰세요.,0.2857142857142857,1.5,False,True
+TT01,TT,27,1,large-v3,chainsaw,20,안전모를 쓰세요, 안 좋은 물을 쓰세요.,0.5714285714285714,1.5,False,True
+TT01,TT,27,1,large-v3,chainsaw,10,안전모를 쓰세요, 안 좋은 물을 쓰세요.,0.5714285714285714,1.5,False,True
+TT01,TT,27,1,large-v3,chainsaw,5,안전모를 쓰세요, 안 좋은 물은 드세요,0.7142857142857143,2.0,False,True
+TT01,TT,27,1,large-v3,chainsaw,0,안전모를 쓰세요, 안 좋은 물을 드세요,0.7142857142857143,2.0,False,True
+TT01,TT,27,1,large-v3,engine,20,안전모를 쓰세요, 안 좋은 모를 쓰세요.,0.2857142857142857,1.5,False,True
+TT01,TT,27,1,large-v3,engine,10,안전모를 쓰세요, 안 좋은 모를 쓰세요.,0.2857142857142857,1.5,False,True
+TT01,TT,27,1,large-v3,engine,5,안전모를 쓰세요, 안좋은 물을 쓰세요.,0.5714285714285714,1.0,False,True
+TT01,TT,27,1,large-v3,engine,0,안전모를 쓰세요, 안좋은 물을 쓰세요,0.5714285714285714,1.0,False,True
+TT01,TT,27,1,large-v3,white,20,안전모를 쓰세요, 안좋은 물을 쓰세요.,0.5714285714285714,1.0,False,True
+TT01,TT,27,1,large-v3,white,10,안전모를 쓰세요, 안좋은 물을 드세요,0.7142857142857143,1.5,False,True
+TT01,TT,27,1,large-v3,white,5,안전모를 쓰세요, 안좋은 물을 드세요,0.7142857142857143,1.5,False,True
+TT01,TT,27,1,large-v3,white,0,안전모를 쓰세요, 안좋은 물을 드세요,0.7142857142857143,1.5,False,True
+TT01,TT,28,1,large-v3,none,clean,장갑을 끼세요, 장갑을 끼세요,0.0,0.0,False,False
+TT01,TT,28,1,large-v3,chainsaw,20,장갑을 끼세요, 장갑을 끼세요.,0.0,0.0,False,False
+TT01,TT,28,1,large-v3,chainsaw,10,장갑을 끼세요, 장갑을 끼세요.,0.0,0.0,False,False
+TT01,TT,28,1,large-v3,chainsaw,5,장갑을 끼세요, 장갑은 끼세요.,0.16666666666666666,0.5,False,False
+TT01,TT,28,1,large-v3,chainsaw,0,장갑을 끼세요, 장갑은 끼세요,0.16666666666666666,0.5,False,False
+TT01,TT,28,1,large-v3,engine,20,장갑을 끼세요, 장갑을 끼세요.,0.0,0.0,False,False
+TT01,TT,28,1,large-v3,engine,10,장갑을 끼세요, 장갑을 끼세요.,0.0,0.0,False,False
+TT01,TT,28,1,large-v3,engine,5,장갑을 끼세요, 장갑은 끼세요,0.16666666666666666,0.5,False,False
+TT01,TT,28,1,large-v3,engine,0,장갑을 끼세요, 감사합니다. 기세요.,1.0,1.0,False,True
+TT01,TT,28,1,large-v3,white,20,장갑을 끼세요, 장갑을 끼세요.,0.0,0.0,False,False
+TT01,TT,28,1,large-v3,white,10,장갑을 끼세요, 한가볼 이때요,0.8333333333333334,1.0,False,True
+TT01,TT,28,1,large-v3,white,5,장갑을 끼세요, 한가득 기대요,0.8333333333333334,1.0,False,True
+TT01,TT,28,1,large-v3,white,0,장갑을 끼세요, 감사합니다.,1.0,1.0,False,True
+TT01,TT,29,1,large-v3,none,clean,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT01,TT,29,1,large-v3,chainsaw,20,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT01,TT,29,1,large-v3,chainsaw,10,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT01,TT,29,1,large-v3,chainsaw,5,만지면 안 돼요, 만지면 안되요,0.16666666666666666,0.6666666666666666,False,False
+TT01,TT,29,1,large-v3,chainsaw,0,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT01,TT,29,1,large-v3,engine,20,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT01,TT,29,1,large-v3,engine,10,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT01,TT,29,1,large-v3,engine,5,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT01,TT,29,1,large-v3,engine,0,만지면 안 돼요, 만지는 안돼요,0.16666666666666666,1.0,False,False
+TT01,TT,29,1,large-v3,white,20,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT01,TT,29,1,large-v3,white,10,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT01,TT,29,1,large-v3,white,5,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT01,TT,29,1,large-v3,white,0,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT01,TT,30,1,large-v3,none,clean,여기는 출입 금지예요, 여기는 조립김치에요.,0.5555555555555556,0.6666666666666666,True,True
+TT01,TT,30,1,large-v3,chainsaw,20,여기는 출입 금지예요, 여기는 조립 짐지예요.,0.3333333333333333,0.6666666666666666,True,True
+TT01,TT,30,1,large-v3,chainsaw,10,여기는 출입 금지예요, 여기는 조립 짐지예요.,0.3333333333333333,0.6666666666666666,True,True
+TT01,TT,30,1,large-v3,chainsaw,5,여기는 출입 금지예요, 여기는 조립 짐지예요.,0.3333333333333333,0.6666666666666666,True,True
+TT01,TT,30,1,large-v3,chainsaw,0,여기는 출입 금지예요, 여기는 조립진지예요.,0.3333333333333333,0.6666666666666666,True,True
+TT01,TT,30,1,large-v3,engine,20,여기는 출입 금지예요, 여기는 조립김치에요.,0.5555555555555556,0.6666666666666666,True,True
+TT01,TT,30,1,large-v3,engine,10,여기는 출입 금지예요, 여기는 조립 짐지에요.,0.4444444444444444,0.6666666666666666,True,True
+TT01,TT,30,1,large-v3,engine,5,여기는 출입 금지예요, 여기는 조립 짐지에요.,0.4444444444444444,0.6666666666666666,True,True
+TT01,TT,30,1,large-v3,engine,0,여기는 출입 금지예요, 여기는 조립 짐시에요.,0.5555555555555556,0.6666666666666666,True,True
+TT01,TT,30,1,large-v3,white,20,여기는 출입 금지예요, 여기는 조립 짐지에요.,0.4444444444444444,0.6666666666666666,True,True
+TT01,TT,30,1,large-v3,white,10,여기는 출입 금지예요, 여기는 조립짐재에요.,0.5555555555555556,0.6666666666666666,True,True
+TT01,TT,30,1,large-v3,white,5,여기는 출입 금지예요, 여기는 조립진대에요.,0.5555555555555556,0.6666666666666666,True,True
+TT01,TT,30,1,large-v3,white,0,여기는 출입 금지예요, 여기는 조립진개에요,0.5555555555555556,0.6666666666666666,True,True
+TT02,TT,1,1,large-v3,none,clean,기계 켜세요, 기계 켜세요.,0.0,0.0,False,False
+TT02,TT,1,1,large-v3,chainsaw,20,기계 켜세요, 기계 켜세요,0.0,0.0,False,False
+TT02,TT,1,1,large-v3,chainsaw,10,기계 켜세요, 聞け!聞かせよ!,1.2,1.0,False,True
+TT02,TT,1,1,large-v3,chainsaw,5,기계 켜세요, 기계에 있어서요.,0.8,1.0,False,True
+TT02,TT,1,1,large-v3,chainsaw,0,기계 켜세요, 기계에 익혀서요,0.8,1.0,False,True
+TT02,TT,1,1,large-v3,engine,20,기계 켜세요, 기계 켜세요.,0.0,0.0,False,False
+TT02,TT,1,1,large-v3,engine,10,기계 켜세요, 기계 켜세요,0.0,0.0,False,False
+TT02,TT,1,1,large-v3,engine,5,기계 켜세요, 기계 켜세요,0.0,0.0,False,False
+TT02,TT,1,1,large-v3,engine,0,기계 켜세요," 기계, 저세상!",0.4,0.5,False,True
+TT02,TT,1,1,large-v3,white,20,기계 켜세요, 기계 켜세요.,0.0,0.0,False,False
+TT02,TT,1,1,large-v3,white,10,기계 켜세요, 기계 켜세요,0.0,0.0,False,False
+TT02,TT,1,1,large-v3,white,5,기계 켜세요, 聞け! 教材を!,1.0,1.0,False,True
+TT02,TT,1,1,large-v3,white,0,기계 켜세요, 이게 또 그냥,1.0,1.5,False,True
+TT02,TT,2,1,large-v3,none,clean,기계 켜지 마세요, 기계 교체 마세요.,0.2857142857142857,0.3333333333333333,False,True
+TT02,TT,2,1,large-v3,chainsaw,20,기계 켜지 마세요, 기계 교체 마세요.,0.2857142857142857,0.3333333333333333,False,True
+TT02,TT,2,1,large-v3,chainsaw,10,기계 켜지 마세요, 기계 교체 마세요.,0.2857142857142857,0.3333333333333333,False,True
+TT02,TT,2,1,large-v3,chainsaw,5,기계 켜지 마세요, 기계 조심하세요.,0.42857142857142855,0.6666666666666666,True,True
+TT02,TT,2,1,large-v3,chainsaw,0,기계 켜지 마세요, 기계 교체 마세요,0.2857142857142857,0.3333333333333333,False,True
+TT02,TT,2,1,large-v3,engine,20,기계 켜지 마세요, 기계 교체 마세요.,0.2857142857142857,0.3333333333333333,False,True
+TT02,TT,2,1,large-v3,engine,10,기계 켜지 마세요, 기계에 껴지지 마세요.,0.42857142857142855,0.6666666666666666,False,True
+TT02,TT,2,1,large-v3,engine,5,기계 켜지 마세요, 기계 결제 마세요.,0.2857142857142857,0.3333333333333333,False,True
+TT02,TT,2,1,large-v3,engine,0,기계 켜지 마세요, 기계 결제 마세요.,0.2857142857142857,0.3333333333333333,False,True
+TT02,TT,2,1,large-v3,white,20,기계 켜지 마세요, 기계 교체 마세요.,0.2857142857142857,0.3333333333333333,False,True
+TT02,TT,2,1,large-v3,white,10,기계 켜지 마세요, 기계 조심하세요.,0.42857142857142855,0.6666666666666666,True,True
+TT02,TT,2,1,large-v3,white,5,기계 켜지 마세요, 기계 조심하세요.,0.42857142857142855,0.6666666666666666,True,True
+TT02,TT,2,1,large-v3,white,0,기계 켜지 마세요, 기계 결정하세요.,0.42857142857142855,0.6666666666666666,True,True
+TT02,TT,3,1,large-v3,none,clean,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT02,TT,3,1,large-v3,chainsaw,20,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT02,TT,3,1,large-v3,chainsaw,10,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT02,TT,3,1,large-v3,chainsaw,5,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT02,TT,3,1,large-v3,chainsaw,0,문을 여세요, 불을 여세요.,0.2,0.5,False,True
+TT02,TT,3,1,large-v3,engine,20,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT02,TT,3,1,large-v3,engine,10,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT02,TT,3,1,large-v3,engine,5,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT02,TT,3,1,large-v3,engine,0,문을 여세요, 문을 여세요,0.0,0.0,False,False
+TT02,TT,3,1,large-v3,white,20,문을 여세요, 문을 여세요.,0.0,0.0,False,False
+TT02,TT,3,1,large-v3,white,10,문을 여세요, 눈을 여보세요.,0.4,1.0,False,True
+TT02,TT,3,1,large-v3,white,5,문을 여세요, 눈은 여대요.,0.6,1.0,False,True
+TT02,TT,3,1,large-v3,white,0,문을 여세요, 눈은 옅어요,0.8,1.0,False,True
+TT02,TT,4,1,large-v3,none,clean,문을 열지 마세요, 문을 열지 마세요.,0.0,0.0,False,False
+TT02,TT,4,1,large-v3,chainsaw,20,문을 열지 마세요, 문을 열지 마세요.,0.0,0.0,False,False
+TT02,TT,4,1,large-v3,chainsaw,10,문을 열지 마세요, 문을 열지 마세요.,0.0,0.0,False,False
+TT02,TT,4,1,large-v3,chainsaw,5,문을 열지 마세요, 문을 열지마세요.,0.0,0.6666666666666666,False,False
+TT02,TT,4,1,large-v3,chainsaw,0,문을 열지 마세요, 오늘이 마지막 날,1.0,1.0,True,True
+TT02,TT,4,1,large-v3,engine,20,문을 열지 마세요, 문을 열지 마세요.,0.0,0.0,False,False
+TT02,TT,4,1,large-v3,engine,10,문을 열지 마세요, 문을 열지 마세요.,0.0,0.0,False,False
+TT02,TT,4,1,large-v3,engine,5,문을 열지 마세요, 문은 열지 마세요.,0.14285714285714285,0.3333333333333333,False,True
+TT02,TT,4,1,large-v3,engine,0,문을 열지 마세요, 문은 열지 마세요.,0.14285714285714285,0.3333333333333333,False,True
+TT02,TT,4,1,large-v3,white,20,문을 열지 마세요, 문을 열어 쯤 하세요,0.42857142857142855,1.0,True,True
+TT02,TT,4,1,large-v3,white,10,문을 열지 마세요, 문을 열어주세요.,0.2857142857142857,0.6666666666666666,True,True
+TT02,TT,4,1,large-v3,white,5,문을 열지 마세요, 문을 열지 마세요.,0.0,0.0,False,False
+TT02,TT,4,1,large-v3,white,0,문을 열지 마세요, 눈을 열지 마세요.,0.14285714285714285,0.3333333333333333,False,True
+TT02,TT,5,1,large-v3,none,clean,멈추세요, 도움 주세요.,0.75,2.0,False,True
+TT02,TT,5,1,large-v3,chainsaw,20,멈추세요, 보험 주세요,0.75,2.0,False,True
+TT02,TT,5,1,large-v3,chainsaw,10,멈추세요, 보험 주세요.,0.75,2.0,False,True
+TT02,TT,5,1,large-v3,chainsaw,5,멈추세요, 보험 주세요.,0.75,2.0,False,True
+TT02,TT,5,1,large-v3,chainsaw,0,멈추세요, 보험 주세요.,0.75,2.0,False,True
+TT02,TT,5,1,large-v3,engine,20,멈추세요, 보험 주세요.,0.75,2.0,False,True
+TT02,TT,5,1,large-v3,engine,10,멈추세요, 보험 주세요,0.75,2.0,False,True
+TT02,TT,5,1,large-v3,engine,5,멈추세요, 보험 주세요,0.75,2.0,False,True
+TT02,TT,5,1,large-v3,engine,0,멈추세요, 멈추세요.,0.0,0.0,False,False
+TT02,TT,5,1,large-v3,white,20,멈추세요, 보험 주세요,0.75,2.0,False,True
+TT02,TT,5,1,large-v3,white,10,멈추세요, 마음 주세요,0.75,2.0,False,True
+TT02,TT,5,1,large-v3,white,5,멈추세요, 마음 주세요,0.75,2.0,False,True
+TT02,TT,5,1,large-v3,white,0,멈추세요, 왕쥬대야,1.0,1.0,False,True
+TT02,TT,6,1,large-v3,none,clean,오늘 날씨가 좋아요, 오늘 날씨가 좋아요.,0.0,0.0,False,False
+TT02,TT,6,1,large-v3,chainsaw,20,오늘 날씨가 좋아요, 오늘 다시 가 좋아요,0.25,0.6666666666666666,False,False
+TT02,TT,6,1,large-v3,chainsaw,10,오늘 날씨가 좋아요, 우든 다시 가쥬아여,0.75,1.0,False,False
+TT02,TT,6,1,large-v3,chainsaw,5,오늘 날씨가 좋아요, 우선 다시 가야죠,0.875,1.0,False,False
+TT02,TT,6,1,large-v3,chainsaw,0,오늘 날씨가 좋아요, 우전단식을 좋아해요,0.75,1.0,False,False
+TT02,TT,6,1,large-v3,engine,20,오늘 날씨가 좋아요, 우린 다시 가 좋아요,0.5,1.0,False,False
+TT02,TT,6,1,large-v3,engine,10,오늘 날씨가 좋아요, 우든 다시 가야죠 아이오,1.0,1.3333333333333333,False,False
+TT02,TT,6,1,large-v3,engine,5,오늘 날씨가 좋아요, 우든 다시 가야죠,0.875,1.0,False,False
+TT02,TT,6,1,large-v3,engine,0,오늘 날씨가 좋아요, 무슨 다이씨가 좋아요,0.5,0.6666666666666666,False,False
+TT02,TT,6,1,large-v3,white,20,오늘 날씨가 좋아요, 오늘 날씨가 좋아요.,0.0,0.0,False,False
+TT02,TT,6,1,large-v3,white,10,오늘 날씨가 좋아요, 우는 날씨가 좋아요,0.25,0.3333333333333333,False,False
+TT02,TT,6,1,large-v3,white,5,오늘 날씨가 좋아요, 우는다니까요,0.875,1.0,False,False
+TT02,TT,6,1,large-v3,white,0,오늘 날씨가 좋아요, 무슨 단식을 써요?,0.875,1.0,False,False
+TT02,TT,7,1,large-v3,none,clean,버튼을 누르세요, 8-12-3,1.0,1.0,False,True
+TT02,TT,7,1,large-v3,chainsaw,20,버튼을 누르세요, 옷트는 2를 세요.,0.7142857142857143,1.5,False,True
+TT02,TT,7,1,large-v3,chainsaw,10,버튼을 누르세요, 버튼을 누르세요.,0.0,0.0,False,False
+TT02,TT,7,1,large-v3,chainsaw,5,버튼을 누르세요, 버튼을 누르세요,0.0,0.0,False,False
+TT02,TT,7,1,large-v3,chainsaw,0,버튼을 누르세요, 워뜨 노래세요,0.7142857142857143,1.0,False,True
+TT02,TT,7,1,large-v3,engine,20,버튼을 누르세요, 옷트는 도래세요,0.7142857142857143,1.0,False,True
+TT02,TT,7,1,large-v3,engine,10,버튼을 누르세요, 어떤 을 누르세요?,0.2857142857142857,1.0,False,True
+TT02,TT,7,1,large-v3,engine,5,버튼을 누르세요, 버튼을 누르세요.,0.0,0.0,False,False
+TT02,TT,7,1,large-v3,engine,0,버튼을 누르세요, 버튼을 누르세요.,0.0,0.0,False,False
+TT02,TT,7,1,large-v3,white,20,버튼을 누르세요, 옷트는 도래세요.,0.7142857142857143,1.0,False,True
+TT02,TT,7,1,large-v3,white,10,버튼을 누르세요, 버튼을 누르세요.,0.0,0.0,False,False
+TT02,TT,7,1,large-v3,white,5,버튼을 누르세요, 버튼을 누르세요.,0.0,0.0,False,False
+TT02,TT,7,1,large-v3,white,0,버튼을 누르세요, 버튼을 누르세요.,0.0,0.0,False,False
+TT02,TT,8,1,large-v3,none,clean,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT02,TT,8,1,large-v3,chainsaw,20,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT02,TT,8,1,large-v3,chainsaw,10,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT02,TT,8,1,large-v3,chainsaw,5,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT02,TT,8,1,large-v3,chainsaw,0,버튼을 누르지 마세요, 버튼은 누르지 마세요.,0.1111111111111111,0.3333333333333333,False,False
+TT02,TT,8,1,large-v3,engine,20,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT02,TT,8,1,large-v3,engine,10,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT02,TT,8,1,large-v3,engine,5,버튼을 누르지 마세요, 버튼은 누르지 마세요.,0.1111111111111111,0.3333333333333333,False,False
+TT02,TT,8,1,large-v3,engine,0,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT02,TT,8,1,large-v3,white,20,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT02,TT,8,1,large-v3,white,10,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT02,TT,8,1,large-v3,white,5,버튼을 누르지 마세요, 버튼을 누르지 마세요.,0.0,0.0,False,False
+TT02,TT,8,1,large-v3,white,0,버튼을 누르지 마세요, 버터는 두르지 마세요.,0.3333333333333333,0.6666666666666666,False,True
+TT02,TT,9,1,large-v3,none,clean,전원을 끄세요, 정원을 그세요.,0.3333333333333333,1.0,False,True
+TT02,TT,9,1,large-v3,chainsaw,20,전원을 끄세요, 정원을 드세요.,0.3333333333333333,1.0,False,True
+TT02,TT,9,1,large-v3,chainsaw,10,전원을 끄세요, 병원을 드세요.,0.3333333333333333,1.0,False,True
+TT02,TT,9,1,large-v3,chainsaw,5,전원을 끄세요, 병원을 드세요.,0.3333333333333333,1.0,False,True
+TT02,TT,9,1,large-v3,chainsaw,0,전원을 끄세요, 정원을 드세요.,0.3333333333333333,1.0,False,True
+TT02,TT,9,1,large-v3,engine,20,전원을 끄세요, 정원을 그으세요.,0.5,1.0,False,True
+TT02,TT,9,1,large-v3,engine,10,전원을 끄세요, 경험을 드세요,0.5,1.0,False,True
+TT02,TT,9,1,large-v3,engine,5,전원을 끄세요, 경험을 드세요,0.5,1.0,False,True
+TT02,TT,9,1,large-v3,engine,0,전원을 끄세요, 경문을 드세요,0.5,1.0,False,True
+TT02,TT,9,1,large-v3,white,20,전원을 끄세요, 평온을 드세요.,0.5,1.0,False,True
+TT02,TT,9,1,large-v3,white,10,전원을 끄세요, 그럼 오늘 드세요,0.8333333333333334,1.5,False,True
+TT02,TT,9,1,large-v3,white,5,전원을 끄세요, 그럼 우리 제세야,1.0,1.5,False,True
+TT02,TT,9,1,large-v3,white,0,전원을 끄세요, 그럼 우리 제4야,1.1666666666666667,1.5,False,True
+TT02,TT,10,1,large-v3,none,clean,전원을 끄지 마세요, 전원을 끄지 마세요.,0.0,0.0,False,False
+TT02,TT,10,1,large-v3,chainsaw,20,전원을 끄지 마세요, 전원을 끄지 마세요.,0.0,0.0,False,False
+TT02,TT,10,1,large-v3,chainsaw,10,전원을 끄지 마세요, 전화가 될 때 뒤에 다시 와요.,1.125,2.0,True,True
+TT02,TT,10,1,large-v3,chainsaw,5,전원을 끄지 마세요, 전원을 2개 맞춰요,0.5,0.6666666666666666,True,True
+TT02,TT,10,1,large-v3,chainsaw,0,전원을 끄지 마세요, 주방도원에 대체 받을게요,1.125,1.0,True,True
+TT02,TT,10,1,large-v3,engine,20,전원을 끄지 마세요, 전원을 끄지 마세요.,0.0,0.0,False,False
+TT02,TT,10,1,large-v3,engine,10,전원을 끄지 마세요, 전원을 끄지 마세요.,0.0,0.0,False,False
+TT02,TT,10,1,large-v3,engine,5,전원을 끄지 마세요, 전원을 끄지 마세요,0.0,0.0,False,False
+TT02,TT,10,1,large-v3,engine,0,전원을 끄지 마세요, 오늘의 데스티니 바템,1.125,1.0,True,True
+TT02,TT,10,1,large-v3,white,20,전원을 끄지 마세요, 전원을 끄지 마세요.,0.0,0.0,False,False
+TT02,TT,10,1,large-v3,white,10,전원을 끄지 마세요, 전원을 듣지 마세요,0.125,0.3333333333333333,False,True
+TT02,TT,10,1,large-v3,white,5,전원을 끄지 마세요, 전원을 듣지 마세요,0.125,0.3333333333333333,False,True
+TT02,TT,10,1,large-v3,white,0,전원을 끄지 마세요, 너무 어릴때지 마세요,0.625,0.6666666666666666,False,True
+TT02,TT,11,1,large-v3,none,clean,사다리에 올라가세요, 사다리에 올라가세요.,0.0,0.0,False,False
+TT02,TT,11,1,large-v3,chainsaw,20,사다리에 올라가세요, 사다리에 올라가세요.,0.0,0.0,False,False
+TT02,TT,11,1,large-v3,chainsaw,10,사다리에 올라가세요, 사다리에 올라가세요.,0.0,0.0,False,False
+TT02,TT,11,1,large-v3,chainsaw,5,사다리에 올라가세요, 사다리에 올라가세요.,0.0,0.0,False,False
+TT02,TT,11,1,large-v3,chainsaw,0,사다리에 올라가세요, 사다리에 올라갔어요.,0.2222222222222222,0.5,False,True
+TT02,TT,11,1,large-v3,engine,20,사다리에 올라가세요, 사다리에 올라가세요.,0.0,0.0,False,False
+TT02,TT,11,1,large-v3,engine,10,사다리에 올라가세요, 사다리에 올라가세요.,0.0,0.0,False,False
+TT02,TT,11,1,large-v3,engine,5,사다리에 올라가세요, 사다리에 올라가세요.,0.0,0.0,False,False
+TT02,TT,11,1,large-v3,engine,0,사다리에 올라가세요, 사다리에 올라가세요.,0.0,0.0,False,False
+TT02,TT,11,1,large-v3,white,20,사다리에 올라가세요, 사다리에 올라가세요.,0.0,0.0,False,False
+TT02,TT,11,1,large-v3,white,10,사다리에 올라가세요, 바다리에 올라가세요.,0.1111111111111111,0.5,False,True
+TT02,TT,11,1,large-v3,white,5,사다리에 올라가세요, 바다리에 올라가세요.,0.1111111111111111,0.5,False,True
+TT02,TT,11,1,large-v3,white,0,사다리에 올라가세요, 바다리에 올라가세요.,0.1111111111111111,0.5,False,True
+TT02,TT,12,1,large-v3,none,clean,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT02,TT,12,1,large-v3,chainsaw,20,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT02,TT,12,1,large-v3,chainsaw,10,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT02,TT,12,1,large-v3,chainsaw,5,사다리에 올라가지 마세요, 사다리에 골라 갈 때가 돼요,0.45454545454545453,1.3333333333333333,True,True
+TT02,TT,12,1,large-v3,chainsaw,0,사다리에 올라가지 마세요, 사다리에 올라갈 때마다,0.36363636363636365,0.6666666666666666,True,True
+TT02,TT,12,1,large-v3,engine,20,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT02,TT,12,1,large-v3,engine,10,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT02,TT,12,1,large-v3,engine,5,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT02,TT,12,1,large-v3,engine,0,사다리에 올라가지 마세요, 사다리에 올라가세요,0.18181818181818182,0.6666666666666666,True,True
+TT02,TT,12,1,large-v3,white,20,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT02,TT,12,1,large-v3,white,10,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT02,TT,12,1,large-v3,white,5,사다리에 올라가지 마세요, 사다리에 올라가지 마세요.,0.0,0.0,False,False
+TT02,TT,12,1,large-v3,white,0,사다리에 올라가지 마세요, 사다리에 올라가지 마세요,0.0,0.0,False,False
+TT02,TT,13,1,large-v3,none,clean,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT02,TT,13,1,large-v3,chainsaw,20,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT02,TT,13,1,large-v3,chainsaw,10,안으로 들어가세요, 안으로 들어가네요,0.125,0.5,False,False
+TT02,TT,13,1,large-v3,chainsaw,5,안으로 들어가세요, 안으로 들어가세요,0.0,0.0,False,False
+TT02,TT,13,1,large-v3,chainsaw,0,안으로 들어가세요, 하나로 드라마세요,0.625,1.0,True,True
+TT02,TT,13,1,large-v3,engine,20,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT02,TT,13,1,large-v3,engine,10,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT02,TT,13,1,large-v3,engine,5,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT02,TT,13,1,large-v3,engine,0,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT02,TT,13,1,large-v3,white,20,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT02,TT,13,1,large-v3,white,10,안으로 들어가세요, 안으로 들어가세요.,0.0,0.0,False,False
+TT02,TT,13,1,large-v3,white,5,안으로 들어가세요, 안으로 들어가세요,0.0,0.0,False,False
+TT02,TT,13,1,large-v3,white,0,안으로 들어가세요, 안으로 우스러가세요,0.375,0.5,False,True
+TT02,TT,14,1,large-v3,none,clean,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT02,TT,14,1,large-v3,chainsaw,20,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT02,TT,14,1,large-v3,chainsaw,10,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT02,TT,14,1,large-v3,chainsaw,5,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT02,TT,14,1,large-v3,chainsaw,0,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT02,TT,14,1,large-v3,engine,20,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT02,TT,14,1,large-v3,engine,10,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT02,TT,14,1,large-v3,engine,5,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT02,TT,14,1,large-v3,engine,0,안으로 들어가지 마세요, 안으로 들어가지 마세요,0.0,0.0,False,False
+TT02,TT,14,1,large-v3,white,20,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT02,TT,14,1,large-v3,white,10,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT02,TT,14,1,large-v3,white,5,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT02,TT,14,1,large-v3,white,0,안으로 들어가지 마세요, 안으로 들어가지 마세요.,0.0,0.0,False,False
+TT02,TT,15,1,large-v3,none,clean,작업을 중지하세요, 작업을 중지하세요.,0.0,0.0,False,False
+TT02,TT,15,1,large-v3,chainsaw,20,작업을 중지하세요, 작업을 중지하세요.,0.0,0.0,False,False
+TT02,TT,15,1,large-v3,chainsaw,10,작업을 중지하세요, 작업을 중지하세요.,0.0,0.0,False,False
+TT02,TT,15,1,large-v3,chainsaw,5,작업을 중지하세요, 작업을 중지하세요.,0.0,0.0,False,False
+TT02,TT,15,1,large-v3,chainsaw,0,작업을 중지하세요, 작업을 중지하세요,0.0,0.0,False,False
+TT02,TT,15,1,large-v3,engine,20,작업을 중지하세요, 작업을 중지하세요.,0.0,0.0,False,False
+TT02,TT,15,1,large-v3,engine,10,작업을 중지하세요, 작업을 중지하세요,0.0,0.0,False,False
+TT02,TT,15,1,large-v3,engine,5,작업을 중지하세요, 작업을 중지하세요,0.0,0.0,False,False
+TT02,TT,15,1,large-v3,engine,0,작업을 중지하세요, 작업을 중지하세요,0.0,0.0,False,False
+TT02,TT,15,1,large-v3,white,20,작업을 중지하세요, 작업을 중지하세요.,0.0,0.0,False,False
+TT02,TT,15,1,large-v3,white,10,작업을 중지하세요, 작업을 중지하세요.,0.0,0.0,False,False
+TT02,TT,15,1,large-v3,white,5,작업을 중지하세요, 작업을 중지하세요.,0.0,0.0,False,False
+TT02,TT,15,1,large-v3,white,0,작업을 중지하세요, 작업을 금지하세요.,0.125,0.5,True,True
+TT02,TT,16,1,large-v3,none,clean,기계를 세우세요, 기계를 세우세요.,0.0,0.0,False,False
+TT02,TT,16,1,large-v3,chainsaw,20,기계를 세우세요, 기계를 세우세요.,0.0,0.0,False,False
+TT02,TT,16,1,large-v3,chainsaw,10,기계를 세우세요, 기계를 세우세요.,0.0,0.0,False,False
+TT02,TT,16,1,large-v3,chainsaw,5,기계를 세우세요, 기계를 세우세요.,0.0,0.0,False,False
+TT02,TT,16,1,large-v3,chainsaw,0,기계를 세우세요, 기계를 세우세요.,0.0,0.0,False,False
+TT02,TT,16,1,large-v3,engine,20,기계를 세우세요, 기계를 세우세요.,0.0,0.0,False,False
+TT02,TT,16,1,large-v3,engine,10,기계를 세우세요, 기계를 세우세요.,0.0,0.0,False,False
+TT02,TT,16,1,large-v3,engine,5,기계를 세우세요, 기계를 세우세요.,0.0,0.0,False,False
+TT02,TT,16,1,large-v3,engine,0,기계를 세우세요, 기계를 세우세요.,0.0,0.0,False,False
+TT02,TT,16,1,large-v3,white,20,기계를 세우세요, 기계를 세우세요.,0.0,0.0,False,False
+TT02,TT,16,1,large-v3,white,10,기계를 세우세요, 기계를 세우세요.,0.0,0.0,False,False
+TT02,TT,16,1,large-v3,white,5,기계를 세우세요, 기계를 세우세요.,0.0,0.0,False,False
+TT02,TT,16,1,large-v3,white,0,기계를 세우세요, 기계를 세우세요.,0.0,0.0,False,False
+TT02,TT,17,1,large-v3,none,clean,모두 멈추세요, 모두 멈추세요.,0.0,0.0,False,False
+TT02,TT,17,1,large-v3,chainsaw,20,모두 멈추세요, 모두 멈추세요.,0.0,0.0,False,False
+TT02,TT,17,1,large-v3,chainsaw,10,모두 멈추세요, 모두 멈추세요.,0.0,0.0,False,False
+TT02,TT,17,1,large-v3,chainsaw,5,모두 멈추세요, 모두 몸 좀 떼요.,0.5,1.5,False,True
+TT02,TT,17,1,large-v3,chainsaw,0,모두 멈추세요, 모두 홈 드세요,0.3333333333333333,1.0,False,True
+TT02,TT,17,1,large-v3,engine,20,모두 멈추세요, 모두 멈추세요.,0.0,0.0,False,False
+TT02,TT,17,1,large-v3,engine,10,모두 멈추세요, 모두 멈추세요.,0.0,0.0,False,False
+TT02,TT,17,1,large-v3,engine,5,모두 멈추세요, 모두 멈추세요.,0.0,0.0,False,False
+TT02,TT,17,1,large-v3,engine,0,모두 멈추세요, 모두 멈추세요,0.0,0.0,False,False
+TT02,TT,17,1,large-v3,white,20,모두 멈추세요, 모두 멈추세요.,0.0,0.0,False,False
+TT02,TT,17,1,large-v3,white,10,모두 멈추세요, 모두 본드세요,0.3333333333333333,0.5,False,True
+TT02,TT,17,1,large-v3,white,5,모두 멈추세요, 모두 번졌어요,0.5,0.5,False,True
+TT02,TT,17,1,large-v3,white,0,모두 멈추세요, 모두 번듯해요.,0.5,0.5,False,True
+TT02,TT,18,1,large-v3,none,clean,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT02,TT,18,1,large-v3,chainsaw,20,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT02,TT,18,1,large-v3,chainsaw,10,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT02,TT,18,1,large-v3,chainsaw,5,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT02,TT,18,1,large-v3,chainsaw,0,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT02,TT,18,1,large-v3,engine,20,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT02,TT,18,1,large-v3,engine,10,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT02,TT,18,1,large-v3,engine,5,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT02,TT,18,1,large-v3,engine,0,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT02,TT,18,1,large-v3,white,20,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT02,TT,18,1,large-v3,white,10,위에서 물건이 떨어져요, 위에서 물건이 떨어져요.,0.0,0.0,False,False
+TT02,TT,18,1,large-v3,white,5,위에서 물건이 떨어져요, 위에서 무섭게 떨어져요.,0.3,0.3333333333333333,False,False
+TT02,TT,18,1,large-v3,white,0,위에서 물건이 떨어져요, 위에서 무조건 떨어져요.,0.3,0.3333333333333333,False,False
+TT02,TT,19,1,large-v3,none,clean,바닥이 미끄러워요, 바닥이 미끄러워요.,0.0,0.0,False,False
+TT02,TT,19,1,large-v3,chainsaw,20,바닥이 미끄러워요, 바닥이 미끄러워요.,0.0,0.0,False,False
+TT02,TT,19,1,large-v3,chainsaw,10,바닥이 미끄러워요, 바닥이 미끄러워요.,0.0,0.0,False,False
+TT02,TT,19,1,large-v3,chainsaw,5,바닥이 미끄러워요, 바닥이 미끄러워요.,0.0,0.0,False,False
+TT02,TT,19,1,large-v3,chainsaw,0,바닥이 미끄러워요, 바닥이 미끄러워요.,0.0,0.0,False,False
+TT02,TT,19,1,large-v3,engine,20,바닥이 미끄러워요, 바닥이 미끄러워요.,0.0,0.0,False,False
+TT02,TT,19,1,large-v3,engine,10,바닥이 미끄러워요, 바닥이 미끄러워요,0.0,0.0,False,False
+TT02,TT,19,1,large-v3,engine,5,바닥이 미끄러워요, 바닥이 미끄러워요,0.0,0.0,False,False
+TT02,TT,19,1,large-v3,engine,0,바닥이 미끄러워요, 바닥이 미끄러워요,0.0,0.0,False,False
+TT02,TT,19,1,large-v3,white,20,바닥이 미끄러워요, 바닥이 미끄러워요.,0.0,0.0,False,False
+TT02,TT,19,1,large-v3,white,10,바닥이 미끄러워요, 바닥이 미끄러워요.,0.0,0.0,False,False
+TT02,TT,19,1,large-v3,white,5,바닥이 미끄러워요, 바닥이 미끄러워요.,0.0,0.0,False,False
+TT02,TT,19,1,large-v3,white,0,바닥이 미끄러워요, 바닥이 미끄러워요.,0.0,0.0,False,False
+TT02,TT,20,1,large-v3,none,clean,뒤에 차가 와요, 뒤에 자가 와요.,0.16666666666666666,0.3333333333333333,False,True
+TT02,TT,20,1,large-v3,chainsaw,20,뒤에 차가 와요, 뒤에 자가 와요,0.16666666666666666,0.3333333333333333,False,True
+TT02,TT,20,1,large-v3,chainsaw,10,뒤에 차가 와요, 뒤에 박아봐요,0.5,0.6666666666666666,False,True
+TT02,TT,20,1,large-v3,chainsaw,5,뒤에 차가 와요, 뒤에 다가가요,0.3333333333333333,0.6666666666666666,False,True
+TT02,TT,20,1,large-v3,chainsaw,0,뒤에 차가 와요, 뒤에 다가와요,0.16666666666666666,0.6666666666666666,False,True
+TT02,TT,20,1,large-v3,engine,20,뒤에 차가 와요, 뒤에 자가 와요.,0.16666666666666666,0.3333333333333333,False,True
+TT02,TT,20,1,large-v3,engine,10,뒤에 차가 와요, 뒤에 다가와요,0.16666666666666666,0.6666666666666666,False,True
+TT02,TT,20,1,large-v3,engine,5,뒤에 차가 와요, 뒤에 다가와요,0.16666666666666666,0.6666666666666666,False,True
+TT02,TT,20,1,large-v3,engine,0,뒤에 차가 와요, 뒤에 다가와요,0.16666666666666666,0.6666666666666666,False,True
+TT02,TT,20,1,large-v3,white,20,뒤에 차가 와요, 뒤에 다가와요,0.16666666666666666,0.6666666666666666,False,True
+TT02,TT,20,1,large-v3,white,10,뒤에 차가 와요, 뒤에 박아 봐요,0.5,0.6666666666666666,False,True
+TT02,TT,20,1,large-v3,white,5,뒤에 차가 와요, 뒤에 다가와요,0.16666666666666666,0.6666666666666666,False,True
+TT02,TT,20,1,large-v3,white,0,뒤에 차가 와요, 뒤에 바깥 라이어,0.8333333333333334,0.6666666666666666,False,True
+TT02,TT,21,1,large-v3,none,clean,만지지 마, 반지지마,0.25,1.0,False,True
+TT02,TT,21,1,large-v3,chainsaw,20,만지지 마, 반지지마,0.25,1.0,False,True
+TT02,TT,21,1,large-v3,chainsaw,10,만지지 마, 반지지마,0.25,1.0,False,True
+TT02,TT,21,1,large-v3,chainsaw,5,만지지 마, 반지지마,0.25,1.0,False,True
+TT02,TT,21,1,large-v3,chainsaw,0,만지지 마, 반지지마,0.25,1.0,False,True
+TT02,TT,21,1,large-v3,engine,20,만지지 마, 단지지마,0.25,1.0,False,True
+TT02,TT,21,1,large-v3,engine,10,만지지 마, 단지지마,0.25,1.0,False,True
+TT02,TT,21,1,large-v3,engine,5,만지지 마, 단지지마,0.25,1.0,False,True
+TT02,TT,21,1,large-v3,engine,0,만지지 마, 반지지마,0.25,1.0,False,True
+TT02,TT,21,1,large-v3,white,20,만지지 마, 반지지마,0.25,1.0,False,True
+TT02,TT,21,1,large-v3,white,10,만지지 마, 반지지마,0.25,1.0,False,True
+TT02,TT,21,1,large-v3,white,5,만지지 마, 반지지마,0.25,1.0,False,True
+TT02,TT,21,1,large-v3,white,0,만지지 마, 난 지지나,0.5,1.0,True,True
+TT02,TT,22,1,large-v3,none,clean,들어가면 안 돼요, 들어가면 안 돼요.,0.0,0.0,False,False
+TT02,TT,22,1,large-v3,chainsaw,20,들어가면 안 돼요, 들어가면 안 돼요.,0.0,0.0,False,False
+TT02,TT,22,1,large-v3,chainsaw,10,들어가면 안 돼요, 들어가면 안돼요.,0.0,0.6666666666666666,False,False
+TT02,TT,22,1,large-v3,chainsaw,5,들어가면 안 돼요, 들어가면 안돼요,0.0,0.6666666666666666,False,False
+TT02,TT,22,1,large-v3,chainsaw,0,들어가면 안 돼요, 들어가면 안돼요,0.0,0.6666666666666666,False,False
+TT02,TT,22,1,large-v3,engine,20,들어가면 안 돼요, 들어가면 안 돼요.,0.0,0.0,False,False
+TT02,TT,22,1,large-v3,engine,10,들어가면 안 돼요, 들어가면 안 돼요.,0.0,0.0,False,False
+TT02,TT,22,1,large-v3,engine,5,들어가면 안 돼요, 들어가면 안돼요.,0.0,0.6666666666666666,False,False
+TT02,TT,22,1,large-v3,engine,0,들어가면 안 돼요, 들어가면 안돼요,0.0,0.6666666666666666,False,False
+TT02,TT,22,1,large-v3,white,20,들어가면 안 돼요, 들어가면 안 돼요.,0.0,0.0,False,False
+TT02,TT,22,1,large-v3,white,10,들어가면 안 돼요, 들어가면 안돼요.,0.0,0.6666666666666666,False,False
+TT02,TT,22,1,large-v3,white,5,들어가면 안 돼요, 들어가면 안돼요.,0.0,0.6666666666666666,False,False
+TT02,TT,22,1,large-v3,white,0,들어가면 안 돼요, 들어가면 안돼요,0.0,0.6666666666666666,False,False
+TT02,TT,23,1,large-v3,none,clean,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT02,TT,23,1,large-v3,chainsaw,20,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT02,TT,23,1,large-v3,chainsaw,10,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT02,TT,23,1,large-v3,chainsaw,5,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT02,TT,23,1,large-v3,chainsaw,0,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT02,TT,23,1,large-v3,engine,20,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT02,TT,23,1,large-v3,engine,10,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT02,TT,23,1,large-v3,engine,5,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT02,TT,23,1,large-v3,engine,0,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT02,TT,23,1,large-v3,white,20,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT02,TT,23,1,large-v3,white,10,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT02,TT,23,1,large-v3,white,5,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT02,TT,23,1,large-v3,white,0,조심하세요, 조심하세요.,0.0,0.0,False,False
+TT02,TT,24,1,large-v3,none,clean,비키세요, 빅키세요,0.25,1.0,False,True
+TT02,TT,24,1,large-v3,chainsaw,20,비키세요, 빗기세요,0.5,1.0,False,True
+TT02,TT,24,1,large-v3,chainsaw,10,비키세요, 빗기세요,0.5,1.0,False,True
+TT02,TT,24,1,large-v3,chainsaw,5,비키세요, 빗기세요,0.5,1.0,False,True
+TT02,TT,24,1,large-v3,chainsaw,0,비키세요, 行きせよ。,1.25,1.0,False,True
+TT02,TT,24,1,large-v3,engine,20,비키세요, 빅키세요,0.25,1.0,False,True
+TT02,TT,24,1,large-v3,engine,10,비키세요, 빅키세요,0.25,1.0,False,True
+TT02,TT,24,1,large-v3,engine,5,비키세요, 빗기세요,0.5,1.0,False,True
+TT02,TT,24,1,large-v3,engine,0,비키세요, ピッチしてよ。,1.75,1.0,False,True
+TT02,TT,24,1,large-v3,white,20,비키세요, 빅키세요,0.25,1.0,False,True
+TT02,TT,24,1,large-v3,white,10,비키세요, 이..이게야,1.0,1.0,False,True
+TT02,TT,24,1,large-v3,white,5,비키세요, 이..이게야,1.0,1.0,False,True
+TT02,TT,24,1,large-v3,white,0,비키세요, 이..이게야..,1.0,1.0,False,True
+TT02,TT,25,1,large-v3,none,clean,왼쪽으로 가세요, 윈쪽으로 가세요.,0.14285714285714285,0.5,False,True
+TT02,TT,25,1,large-v3,chainsaw,20,왼쪽으로 가세요, 윈쪽으로 가세요,0.14285714285714285,0.5,False,True
+TT02,TT,25,1,large-v3,chainsaw,10,왼쪽으로 가세요, 윈쪽으로 가세요,0.14285714285714285,0.5,False,True
+TT02,TT,25,1,large-v3,chainsaw,5,왼쪽으로 가세요, 윈쪽으로 가세요,0.14285714285714285,0.5,False,True
+TT02,TT,25,1,large-v3,chainsaw,0,왼쪽으로 가세요, 윈쪽으로 가세요.,0.14285714285714285,0.5,False,True
+TT02,TT,25,1,large-v3,engine,20,왼쪽으로 가세요, 윈쪽으로 가세요.,0.14285714285714285,0.5,False,True
+TT02,TT,25,1,large-v3,engine,10,왼쪽으로 가세요, 윈측으로 가세요.,0.2857142857142857,0.5,False,True
+TT02,TT,25,1,large-v3,engine,5,왼쪽으로 가세요, 윈측으로 가세요.,0.2857142857142857,0.5,False,True
+TT02,TT,25,1,large-v3,engine,0,왼쪽으로 가세요, 윈측으로 가세요.,0.2857142857142857,0.5,False,True
+TT02,TT,25,1,large-v3,white,20,왼쪽으로 가세요, 윈쪽으로 가세요.,0.14285714285714285,0.5,False,True
+TT02,TT,25,1,large-v3,white,10,왼쪽으로 가세요, 윗쪽으로 가세요.,0.14285714285714285,0.5,False,True
+TT02,TT,25,1,large-v3,white,5,왼쪽으로 가세요, 윗쪽으로 가세요.,0.14285714285714285,0.5,False,True
+TT02,TT,25,1,large-v3,white,0,왼쪽으로 가세요, 왼쪽으로 가세요,0.0,0.0,False,False
+TT02,TT,26,1,large-v3,none,clean,뒤로 물러나세요, 뒤로 물러나세요.,0.0,0.0,False,False
+TT02,TT,26,1,large-v3,chainsaw,20,뒤로 물러나세요, 뒤로 물러나세요.,0.0,0.0,False,False
+TT02,TT,26,1,large-v3,chainsaw,10,뒤로 물러나세요, 뒤로 물러나세요.,0.0,0.0,False,False
+TT02,TT,26,1,large-v3,chainsaw,5,뒤로 물러나세요, 이대로 물러나세요.,0.2857142857142857,0.5,False,True
+TT02,TT,26,1,large-v3,chainsaw,0,뒤로 물러나세요, 이대로 물러나세요,0.2857142857142857,0.5,False,True
+TT02,TT,26,1,large-v3,engine,20,뒤로 물러나세요, 뒤로 물러나세요.,0.0,0.0,False,False
+TT02,TT,26,1,large-v3,engine,10,뒤로 물러나세요, 1호 물러나세요.,0.2857142857142857,0.5,False,True
+TT02,TT,26,1,large-v3,engine,5,뒤로 물러나세요, 뒤로 물러나세요.,0.0,0.0,False,False
+TT02,TT,26,1,large-v3,engine,0,뒤로 물러나세요, 뒤로 물러나세요.,0.0,0.0,False,False
+TT02,TT,26,1,large-v3,white,20,뒤로 물러나세요, 뒤로 물러나세요.,0.0,0.0,False,False
+TT02,TT,26,1,large-v3,white,10,뒤로 물러나세요, 뒤로 물러나세요.,0.0,0.0,False,False
+TT02,TT,26,1,large-v3,white,5,뒤로 물러나세요, 뒤로 물러나세요.,0.0,0.0,False,False
+TT02,TT,26,1,large-v3,white,0,뒤로 물러나세요, 뒤로 물러나세요.,0.0,0.0,False,False
+TT02,TT,27,1,large-v3,none,clean,안전모를 쓰세요, 안전모를 쓰세요.,0.0,0.0,False,False
+TT02,TT,27,1,large-v3,chainsaw,20,안전모를 쓰세요, 안전모를 쓰세요.,0.0,0.0,False,False
+TT02,TT,27,1,large-v3,chainsaw,10,안전모를 쓰세요, 안전모를 쓰세요.,0.0,0.0,False,False
+TT02,TT,27,1,large-v3,chainsaw,5,안전모를 쓰세요, 안전모를 쓰세요.,0.0,0.0,False,False
+TT02,TT,27,1,large-v3,chainsaw,0,안전모를 쓰세요, 안전모를 쓰세요,0.0,0.0,False,False
+TT02,TT,27,1,large-v3,engine,20,안전모를 쓰세요, 안전모를 쓰세요.,0.0,0.0,False,False
+TT02,TT,27,1,large-v3,engine,10,안전모를 쓰세요, 안전모를 쓰세요.,0.0,0.0,False,False
+TT02,TT,27,1,large-v3,engine,5,안전모를 쓰세요, 안전모를 쓰세요.,0.0,0.0,False,False
+TT02,TT,27,1,large-v3,engine,0,안전모를 쓰세요, 안 좋은 물을 쓰세요.,0.5714285714285714,1.5,False,True
+TT02,TT,27,1,large-v3,white,20,안전모를 쓰세요, 안전모를 쓰세요.,0.0,0.0,False,False
+TT02,TT,27,1,large-v3,white,10,안전모를 쓰세요, 안전모를 쓰세요.,0.0,0.0,False,False
+TT02,TT,27,1,large-v3,white,5,안전모를 쓰세요, 안전모를 쓰세요.,0.0,0.0,False,False
+TT02,TT,27,1,large-v3,white,0,안전모를 쓰세요, 안전모를 쓰세요.,0.0,0.0,False,False
+TT02,TT,28,1,large-v3,none,clean,장갑을 끼세요, 장갑을 끼세요.,0.0,0.0,False,False
+TT02,TT,28,1,large-v3,chainsaw,20,장갑을 끼세요, 장갑을 끼세요.,0.0,0.0,False,False
+TT02,TT,28,1,large-v3,chainsaw,10,장갑을 끼세요, 장갑을 끼세요.,0.0,0.0,False,False
+TT02,TT,28,1,large-v3,chainsaw,5,장갑을 끼세요, 장갑을 끼세요.,0.0,0.0,False,False
+TT02,TT,28,1,large-v3,chainsaw,0,장갑을 끼세요, 삼각은 기세요,0.6666666666666666,1.0,False,True
+TT02,TT,28,1,large-v3,engine,20,장갑을 끼세요, 장갑을 끼세요.,0.0,0.0,False,False
+TT02,TT,28,1,large-v3,engine,10,장갑을 끼세요, 장갑을 끼세요.,0.0,0.0,False,False
+TT02,TT,28,1,large-v3,engine,5,장갑을 끼세요, 장갑을 끼세요.,0.0,0.0,False,False
+TT02,TT,28,1,large-v3,engine,0,장갑을 끼세요, 장갑은 끼세요,0.16666666666666666,0.5,False,False
+TT02,TT,28,1,large-v3,white,20,장갑을 끼세요, 장갑을 끼세요.,0.0,0.0,False,False
+TT02,TT,28,1,large-v3,white,10,장갑을 끼세요, 삼각을 끼세요.,0.3333333333333333,0.5,False,True
+TT02,TT,28,1,large-v3,white,5,장갑을 끼세요, 삼각은 끼세요.,0.5,0.5,False,True
+TT02,TT,28,1,large-v3,white,0,장갑을 끼세요, 감각은 기세요,0.6666666666666666,1.0,False,True
+TT02,TT,29,1,large-v3,none,clean,만지면 안 돼요, 반지면 안 돼요.,0.16666666666666666,0.3333333333333333,False,True
+TT02,TT,29,1,large-v3,chainsaw,20,만지면 안 돼요, 만지면 안 돼요.,0.0,0.0,False,False
+TT02,TT,29,1,large-v3,chainsaw,10,만지면 안 돼요, 만지면 안 돼요.,0.0,0.0,False,False
+TT02,TT,29,1,large-v3,chainsaw,5,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT02,TT,29,1,large-v3,chainsaw,0,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT02,TT,29,1,large-v3,engine,20,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT02,TT,29,1,large-v3,engine,10,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT02,TT,29,1,large-v3,engine,5,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT02,TT,29,1,large-v3,engine,0,만지면 안 돼요, 반지면 안돼요,0.16666666666666666,1.0,False,True
+TT02,TT,29,1,large-v3,white,20,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT02,TT,29,1,large-v3,white,10,만지면 안 돼요, 만지면 안돼요,0.0,0.6666666666666666,False,False
+TT02,TT,29,1,large-v3,white,5,만지면 안 돼요, 만지면 안돼요.,0.0,0.6666666666666666,False,False
+TT02,TT,29,1,large-v3,white,0,만지면 안 돼요, 만지면 안돼요.,0.0,0.6666666666666666,False,False
+TT02,TT,30,1,large-v3,none,clean,여기는 출입 금지예요, 여기는 주릅 김칭이에요.,0.6666666666666666,0.6666666666666666,True,True
+TT02,TT,30,1,large-v3,chainsaw,20,여기는 출입 금지예요, 여기는 주릅 김칭이에요.,0.6666666666666666,0.6666666666666666,True,True
+TT02,TT,30,1,large-v3,chainsaw,10,여기는 출입 금지예요, 여기는 주릅 김치예요.,0.4444444444444444,0.6666666666666666,True,True
+TT02,TT,30,1,large-v3,chainsaw,5,여기는 출입 금지예요, 여기는 주릅 김치에요,0.5555555555555556,0.6666666666666666,True,True
+TT02,TT,30,1,large-v3,chainsaw,0,여기는 출입 금지예요, 여기는 무릎진증이에요,0.6666666666666666,0.6666666666666666,True,True
+TT02,TT,30,1,large-v3,engine,20,여기는 출입 금지예요, 여기는 주릅 김칭이에요.,0.6666666666666666,0.6666666666666666,True,True
+TT02,TT,30,1,large-v3,engine,10,여기는 출입 금지예요, 여기는 주릅 김칭이에요.,0.6666666666666666,0.6666666666666666,True,True
+TT02,TT,30,1,large-v3,engine,5,여기는 출입 금지예요, 여기는 주릅 김칭이에요.,0.6666666666666666,0.6666666666666666,True,True
+TT02,TT,30,1,large-v3,engine,0,여기는 출입 금지예요, 여기는 주릅진증이에요.,0.6666666666666666,0.6666666666666666,True,True
+TT02,TT,30,1,large-v3,white,20,여기는 출입 금지예요, 여기는 주릅 김칭이에요.,0.6666666666666666,0.6666666666666666,True,True
+TT02,TT,30,1,large-v3,white,10,여기는 출입 금지예요, 여기는 그릇 증칭이에요.,0.6666666666666666,0.6666666666666666,True,True
+TT02,TT,30,1,large-v3,white,5,여기는 출입 금지예요, 여기는 그릇 빙팅이에요.,0.6666666666666666,0.6666666666666666,True,True
+TT02,TT,30,1,large-v3,white,0,여기는 출입 금지예요, 여기는 그릇 빙팅이에요.,0.6666666666666666,0.6666666666666666,True,True
