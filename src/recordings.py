@@ -13,7 +13,6 @@ def list_recordings(folder):
             "speaker": speaker,
             "group": speaker[:2],
             "id": str(int(sentence_id)),
-            "take": item["take"],
             "take": str(int(take)),
             "path": os.path.join(folder, name),
         })
