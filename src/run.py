@@ -13,7 +13,12 @@ from transcribe import transcribe
 # python src/run.py                    → computer voice
 # python src/run.py data/recordings    → real recordings
 SOURCE = sys.argv[1] if len(sys.argv) > 1 else "tts"
-OUTPUT = "results/tts_noise.csv" if SOURCE == "tts" else "results/recordings_noise.csv"
+model_name = sys.argv[2] if len(sys.argv) > 2 else "medium"
+
+kind = "tts" if SOURCE == "tts" else "recordings"
+OUTPUT = f"results/{kind}_{model_name}.csv"
+
+
 
 
 def tts_items(rows):
@@ -22,7 +27,7 @@ def tts_items(rows):
         path = f"data/tts/{row['id']}.mp3"
         if not os.path.exists(path):
             gTTS(row["text"], lang="ko").save(path)
-        items.append({"speaker": "TTS", "group": "TTS", "id": row["id"], "path": path})
+        items.append({"speaker": "TTS", "group": "TTS", "id": row["id"], "take": "1", "path": path})
     return items
 
 
@@ -46,7 +51,7 @@ with open(f"{ESC}/meta/esc50.csv", encoding="utf-8") as f:
         if name in ["engine", "chainsaw"] and name not in noises:
             noises[name] = whisper.load_audio(f"{ESC}/audio/{line['filename']}")
 
-model_name = "medium"
+
 model = whisper.load_model(model_name)
 
 results = []
