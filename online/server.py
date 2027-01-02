@@ -35,8 +35,20 @@ AUDIO = os.path.join(DATA, "recordings")
 DB = os.path.join(DATA, "speakers.db")
 MAX_BYTES = 1_500_000                                    # about 45 seconds at 16 kHz
 
+LANGUAGES = ["Uzbek", "Korean", "Russian", "Tajik", "Karakalpak", "Kazakh", "Kyrgyz", "Turkmen",
+             "Chinese", "Vietnamese", "Mongolian", "Nepali", "Thai", "Indonesian", "Khmer",
+             "Burmese", "Bengali", "Sinhala", "Urdu", "Hindi", "Filipino", "English", "Other"]
+
+# The native language decides the speaker group. Every other language becomes OT.
+GROUPS = {"Uzbek": "UZ", "Korean": "KR"}
+
 # Fixed answers only. Do not rename them after recording starts.
 OPTIONS = {
+    "native_language": LANGUAGES,
+    "country": ["Uzbekistan", "South Korea", "Russia", "Kazakhstan", "Kyrgyzstan", "Tajikistan",
+                "Turkmenistan", "China", "Vietnam", "Mongolia", "Nepal", "Thailand", "Indonesia",
+                "Cambodia", "Myanmar", "Bangladesh", "Sri Lanka", "Pakistan", "India",
+                "Philippines", "United States", "Other"],
     "korean_level": ["Beginner", "Intermediate", "Advanced", "Native", "Prefer not to say"],
     "time_in_korea": ["Never lived there", "Less than 6 months", "6-12 months", "1-3 years",
                       "3-5 years", "More than 5 years", "Prefer not to say"],
@@ -44,8 +56,7 @@ OPTIONS = {
     "gender": ["Female", "Male", "Other", "Prefer not to say"],
     "device": ["Phone", "Laptop or computer", "Tablet"],
     "microphone": ["Built-in microphone", "Wired headset", "Wireless headset", "Other"],
-    "home_languages": ["Uzbek", "Russian", "Tajik", "Karakalpak", "Kazakh", "Kyrgyz",
-                       "Korean", "Other", "Prefer not to say"],
+    "home_languages": LANGUAGES + ["Prefer not to say"],
 }
 FIELDS = list(OPTIONS)
 lock = threading.Lock()
@@ -60,8 +71,11 @@ def load_sentences():
 def load_consent():
     with open(os.path.join(HERE, "consent.json"), encoding="utf-8") as f:
         consent = json.load(f)
-    # Real groups open only when every [placeholder] has been replaced.
-    consent["ready"] = not any("[" in str(v) for v in consent.values())
+    # Real recording opens only when the number, Uzbek and Korean texts are filled in.
+    # Another language is offered only if its own approved text is filled in.
+    filled = {k for k, v in consent.items() if str(v).strip() and "[" not in str(v)}
+    consent["ready"] = {"approval_number", "uz", "ko"} <= filled
+    consent["languages"] = [x for x in ("uz", "ru", "ko", "en") if x in filled or not consent["ready"]]
     return consent
 
 
@@ -78,6 +92,10 @@ def prepare():
         db.execute(f"""CREATE TABLE IF NOT EXISTS speakers (
             code TEXT PRIMARY KEY, token TEXT UNIQUE, joined TEXT, consent_version TEXT,
             withdrawn INTEGER DEFAULT 0, {", ".join(f + " TEXT" for f in FIELDS)})""")
+        have = {row["name"] for row in db.execute("PRAGMA table_info(speakers)")}
+        for field in FIELDS:                        # add questions that are new since last time
+            if field not in have:
+                db.execute(f"ALTER TABLE speakers ADD COLUMN {field} TEXT DEFAULT ''")
 
 
 def hashed(token):
@@ -222,14 +240,16 @@ class Handler(BaseHTTPRequestHandler):
     def join(self, body):
         try:
             info = json.loads(body)
-            group, answers = info.get("group"), check_answers(info)
+            answers = check_answers(info)
         except (ValueError, AttributeError, TypeError):
             return self.reply({"error": "answers"}, 400)
         consent = load_consent()
-        if group not in ("UZ", "KR", "TT") or answers is None or info.get("consent") is not True:
+        if answers is None or info.get("consent") is not True:
             return self.reply({"error": "answers"}, 400)
-        if group != "TT" and not consent["ready"]:
-            return self.reply({"error": "closed"}, 403)
+        if info.get("test") is True or not consent["ready"]:
+            group = "TT"
+        else:
+            group = GROUPS.get(answers["native_language"], "OT")
         with lock:                                  # at most 20 new people per minute
             now = time.time()
             recent_joins[:] = [t for t in recent_joins if now - t < 60]

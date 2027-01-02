@@ -2,6 +2,7 @@
   "version": "draft",
   "approval_number": "[APPROVAL NUMBER]",
   "uz": "[Paste the approved Uzbek consent text here]",
+  "ru": "[Вставьте сюда утверждённый текст согласия на русском языке]",
   "ko": "[승인된 한국어 동의서 내용을 여기에 붙여 넣으세요]",
   "en": "[Paste the approved English consent text here]"
 }
