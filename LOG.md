@@ -35,3 +35,10 @@
 - Bug fixed: "마세요" was not counted as a "don't" form. Flips recalculated with rescore.py.
 - A bigger model did not reduce critical errors on my voice
 - AI Hub 505 and 71479 may include Uzbek speakers, Korean nationals only
+## 2027-01-02
+- Built an online recorder (online/): one shared link, automatic speaker numbers, 2 readings per sentence
+- Runs on my server in France, HTTPS, 16 kHz mono WAV, about 6 MB per person
+- Test speakers (TT) read 4 sentences, real speakers read 40 sentences twice
+- Tested on my phone: 7 recordings saved, downloaded and checked by listening
+- Online test files are in data/online_test. Their TT01 and TT02 are NOT the same as the laptop TT01 and TT02.
+- Not open yet: needs approval number and approved consent text in consent.json
